@@ -50,7 +50,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
         "url": "https://www.highlightsmoroccotours.com/public/logo-highlights-morocco-tours.png"
       },
       "image": "https://www.highlightsmoroccotours.com/public/og-highlights-morocco-tours.jpg",
-      "description": "Private tour operator based in Morocco offering tailor-made multi-day tours and day trips from Marrakech, Casablanca, Fes, Rabat, Tangier, Errachidia, Ouarzazate and Merzouga, with local drivers and expert guides, Sahara desert camps and Marrakech riads.",
+      "description": "Private tour operator based in Morocco offering tailor-made multi-day tours and day trips from Marrakech, Casablanca, Fes, Rabat, Tangier, Errachidia, Ouarzazate, Merzouga and Agadir, with local drivers and expert guides, Sahara desert camps and Marrakech riads.",
       "telephone": "+212668561321",
       "email": "contact@highlightsmoroccotours.com",
       "address": {
@@ -90,6 +90,10 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
         {
           "@type": "City",
           "name": "Merzouga"
+        },
+        {
+          "@type": "City",
+          "name": "Agadir"
         }
       ],
       "knowsLanguage": [
@@ -410,7 +414,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
 #book-modal{position:fixed;inset:0;z-index:100;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 16px;background:rgba(0,0,0,.7);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 #book-modal.open{display:flex}
 #book-modal .cl{position:absolute;right:14px;top:12px;z-index:5;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.06);color:#14100a;font-size:24px;line-height:1;cursor:pointer}
-</style></head>
+</style><style data-orph>@media(min-width:640px) and (max-width:1023.98px){ul[data-orph]>li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 12px)}}@media(min-width:1024px){ul[data-orph="3"]>li:last-child:nth-child(3n+1){grid-column:2}ul[data-orph="4"]>li:last-child:nth-child(4n+1){grid-column:2/span 2;justify-self:center;width:calc(50% - 12px)}}</style></head>
 <body class="bg-[#0b0b0b] font-sans text-gray-800 antialiased">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K2WRCDPL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="#content" class="sr-only z-[60] rounded bg-white px-4 py-2 text-sm font-semibold text-gray-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Ir al contenido</a>
@@ -429,6 +433,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
               <li><a href="/es/tours/from-rabat/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Rabat</a></li>
               <li><a href="/es/tours/from-tangier/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Tánger</a></li>
               <li><a href="/es/tours/from-errachidia/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Errachidia</a></li>
+              <li><a href="/es/tours/from-agadir/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Agadir</a></li>
               <li class="mt-1 border-t border-white/10 pt-1"><a href="/es/tours/" class="flex items-center justify-between px-5 py-2.5 text-sm font-semibold text-gold-300 transition hover:bg-white/5">Todos los tours <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></a></li>
             </ul>
           </div>
@@ -442,6 +447,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
               <li><a href="/es/day-trips/from-fes/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Fez</a></li>
               <li><a href="/es/day-trips/from-ouarzazate/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Ouarzazate</a></li>
               <li><a href="/es/day-trips/from-merzouga/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Merzouga</a></li>
+              <li><a href="/es/day-trips/from-agadir/" class="block px-5 py-2.5 text-sm text-white/85 transition hover:bg-white/5 hover:pl-6 hover:text-gold-300">Desde Agadir</a></li>
               <li class="mt-1 border-t border-white/10 pt-1" data-x="all-day-trips"><a href="/es/day-trips/" class="flex items-center justify-between px-5 py-2.5 text-sm font-semibold text-gold-300 transition hover:bg-white/5">Todas las excursiones <i class="fas fa-arrow-right text-[10px]" aria-hidden="true"></i></a></li>
             </ul>
           </div>
@@ -485,6 +491,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
               <li><a href="/es/tours/from-rabat/" class="block py-2.5">Desde Rabat</a></li>
               <li><a href="/es/tours/from-tangier/" class="block py-2.5">Desde Tánger</a></li>
               <li><a href="/es/tours/from-errachidia/" class="block py-2.5">Desde Errachidia</a></li>
+              <li><a href="/es/tours/from-agadir/" class="block py-2.5">Desde Agadir</a></li>
               <li><a href="/es/tours/" class="block py-2.5 font-semibold text-gold-300">Todos los tours</a></li>
             </ul>
           </details>
@@ -497,6 +504,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
               <li><a href="/es/day-trips/from-fes/" class="block py-2.5">Desde Fez</a></li>
               <li><a href="/es/day-trips/from-ouarzazate/" class="block py-2.5">Desde Ouarzazate</a></li>
               <li><a href="/es/day-trips/from-merzouga/" class="block py-2.5">Desde Merzouga</a></li>
+              <li><a href="/es/day-trips/from-agadir/" class="block py-2.5">Desde Agadir</a></li>
             </ul>
           </details>
         </li>
@@ -974,7 +982,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
     <section class="bg-white px-5 py-20 sm:py-24">
       <div class="mx-auto max-w-7xl">
         <div class="mx-auto max-w-3xl text-center"><p class="mb-5 flex items-center justify-center gap-4 text-xs font-semibold uppercase tracking-[0.35em] text-gold-600 sm:text-[13px]"><span class="h-px w-10 bg-gold-500" aria-hidden="true"></span>Ciudades de salida<span class="h-px w-10 bg-gold-500" aria-hidden="true"></span></p><h2 class="font-display text-3xl font-semibold leading-tight text-[#14100a] sm:text-5xl">Tours desde <span class="italic text-gold-600">cada ciudad</span></h2><p class="mt-6 font-jost text-base leading-8 text-gray-600 sm:text-lg">Tours privados con conductor y guía local, planificados según tus fechas y tu ritmo.</p></div>
-        <ul class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-orph="3">
           <li>
             <a href="/es/tours/from-marrakech/" class="group flex h-full flex-col overflow-hidden rounded-3xl border border-gold-400/30 bg-[#0b0b0b] text-white shadow-xl shadow-black/30 transition duration-300 hover:-translate-y-2 hover:border-gold-400 hover:shadow-2xl hover:shadow-gold-500/25">
               <div class="relative h-52 overflow-hidden">
@@ -1055,6 +1063,20 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
                 <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-gold-300">Tours desde</p>
                 <h3 class="mt-2 font-display text-2xl font-semibold text-white">Errachidia</h3>
                 <p class="mt-4 font-jost text-[15px] leading-7 text-white/65">La puerta de entrada al oasis de Tafilalt y a las dunas del Sahara del sureste.</p>
+                <span class="mt-auto flex items-center gap-2 pt-7 text-[13px] font-bold uppercase tracking-[0.16em] text-gold-300">Explorar tours <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current transition group-hover:translate-x-1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/es/tours/from-agadir/" class="group flex h-full flex-col overflow-hidden rounded-3xl border border-gold-400/30 bg-[#0b0b0b] text-white shadow-xl shadow-black/30 transition duration-300 hover:-translate-y-2 hover:border-gold-400 hover:shadow-2xl hover:shadow-gold-500/25">
+              <div class="relative h-52 overflow-hidden">
+                <picture><source type="image/webp" srcset="/public/hero-agadir-beach-bay-morocco-800.webp" /><img src="/public/hero-agadir-beach-bay-morocco-800.jpg" alt="Bahía y playa de Agadir al pie de las colinas de la costa atlántica de Marruecos" width="800" height="534" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" style="object-position:center 60%" /></picture>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-7">
+                <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-gold-300">Tours desde</p>
+                <h3 class="mt-2 font-display text-2xl font-semibold text-white">Agadir</h3>
+                <p class="mt-4 font-jost text-[15px] leading-7 text-white/65">La ciudad de playa del Atlántico, con un tour de 3 días por el Sahara y excursiones a Marrakech, Essaouira y Taroudant.</p>
                 <span class="mt-auto flex items-center gap-2 pt-7 text-[13px] font-bold uppercase tracking-[0.16em] text-gold-300">Explorar tours <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current transition group-hover:translate-x-1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               </div>
             </a>
@@ -1188,7 +1210,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             <div><label for="c-name" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Nombre completo</label><input id="c-name" name="name" type="text" autocomplete="name" required placeholder="Tu nombre" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
             <div><label for="c-email" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Correo electrónico</label><input id="c-email" name="email" type="email" autocomplete="email" required placeholder="tu@ejemplo.com" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
             <div><label for="c-phone" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">WhatsApp (opcional)</label><input id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="+34 600 000 000" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
-            <div><label for="c-dest" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Destino</label><select id="c-dest" name="dest" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"><option value="">Cualquier destino</option><option>Marrakech</option><option>Casablanca</option><option>Fez</option><option>Rabat</option><option>Tánger</option><option>Errachidia</option><option>Ouarzazate</option><option>Merzouga</option></select></div>
+            <div><label for="c-dest" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Destino</label><select id="c-dest" name="dest" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"><option value="">Cualquier destino</option><option>Marrakech</option><option>Casablanca</option><option>Fez</option><option>Rabat</option><option>Tánger</option><option>Errachidia</option><option>Ouarzazate</option><option>Merzouga</option><option>Agadir</option></select></div>
             <div><label for="c-date" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Fecha de viaje</label><input id="c-date" name="date" type="date" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
             <div><label for="c-guests" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Viajeros</label><select id="c-guests" name="guests" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"><option value="">¿Cuántos viajeros?</option><option>1 viajero</option><option>2 viajeros</option><option>3-4 viajeros</option><option>5-8 viajeros</option><option>9 o más viajeros</option></select></div>
             <div class="sm:col-span-2"><label for="c-message" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Tu mensaje</label><textarea id="c-message" name="message" rows="4" required placeholder="Cuéntanos qué te gustaría ver y hacer..." class="contact-input w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 py-3 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"></textarea></div>
@@ -1225,7 +1247,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
         </div>
         <nav aria-label="Tours">
           <h2 class="font-cormorant text-lg font-bold uppercase tracking-[0.14em] text-gold-300">Tours</h2>
-          <ul class="mt-5 space-y-3 font-jost text-[15px] text-white/70"><li><a href="/es/tours/from-marrakech/" class="transition hover:text-gold-300">Desde Marrakech</a></li><li><a href="/es/tours/from-casablanca/" class="transition hover:text-gold-300">Desde Casablanca</a></li><li><a href="/es/tours/from-fes/" class="transition hover:text-gold-300">Desde Fez</a></li><li><a href="/es/tours/from-rabat/" class="transition hover:text-gold-300">Desde Rabat</a></li><li><a href="/es/tours/from-tangier/" class="transition hover:text-gold-300">Desde Tánger</a></li><li><a href="/es/tours/from-errachidia/" class="transition hover:text-gold-300">Desde Errachidia</a></li></ul>
+          <ul class="mt-5 space-y-3 font-jost text-[15px] text-white/70"><li><a href="/es/tours/from-marrakech/" class="transition hover:text-gold-300">Desde Marrakech</a></li><li><a href="/es/tours/from-casablanca/" class="transition hover:text-gold-300">Desde Casablanca</a></li><li><a href="/es/tours/from-fes/" class="transition hover:text-gold-300">Desde Fez</a></li><li><a href="/es/tours/from-rabat/" class="transition hover:text-gold-300">Desde Rabat</a></li><li><a href="/es/tours/from-tangier/" class="transition hover:text-gold-300">Desde Tánger</a></li><li><a href="/es/tours/from-errachidia/" class="transition hover:text-gold-300">Desde Errachidia</a></li><li><a href="/es/tours/from-agadir/" class="transition hover:text-gold-300">Desde Agadir</a></li></ul>
           <h2 class="mt-9 font-cormorant text-lg font-bold uppercase tracking-[0.14em] text-gold-300 footer-extra">Tours populares</h2>
           <ul class="mt-5 space-y-3 font-jost text-[15px] text-white/70"><li><a href="/es/tours/2-day-marrakech-to-merzouga-desert-tour/" class="transition hover:text-gold-300">Tour 2 días a Merzouga</a></li><li><a href="/es/tours/3-day-marrakech-to-merzouga-desert-tour/" class="transition hover:text-gold-300">Tour 3 días a Merzouga</a></li><li><a href="/es/tours/4-day-marrakech-to-merzouga-desert-tour/" class="transition hover:text-gold-300">Tour 4 días a Merzouga</a></li><li><a href="/es/tours/2-day-marrakech-to-zagora-desert-tour/" class="transition hover:text-gold-300">Tour 2 días a Zagora</a></li><li><a href="/es/tours/3-day-marrakech-to-fes-desert-tour/" class="transition hover:text-gold-300">Marrakech a Fez</a></li><li><a href="/es/tours/family-marrakech-to-merzouga-desert-tour/" class="transition hover:text-gold-300">Tour familiar</a></li><li><a href="/es/tours/honeymoon-marrakech-to-merzouga-desert-tour/" class="transition hover:text-gold-300">Tour de luna de miel</a></li></ul>
         </nav>
@@ -1321,7 +1343,7 @@ fit();on();addEventListener('scroll',on,{passive:true});addEventListener('resize
             <div><label for="bk-name" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Nombre completo</label><input id="bk-name" name="name" type="text" autocomplete="name" required placeholder="Tu nombre" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
             <div><label for="bk-email" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Correo electrónico</label><input id="bk-email" name="email" type="email" autocomplete="email" required placeholder="tu@ejemplo.com" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
             <div><label for="bk-phone" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">WhatsApp (opcional)</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" placeholder="+34 600 000 000" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
-            <div><label for="bk-dest" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Destino</label><select id="bk-dest" name="dest" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"><option value="">Cualquier destino</option><option>Marrakech</option><option>Casablanca</option><option>Fez</option><option>Rabat</option><option>Tánger</option><option>Errachidia</option><option>Ouarzazate</option><option>Merzouga</option></select></div>
+            <div><label for="bk-dest" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Destino</label><select id="bk-dest" name="dest" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"><option value="">Cualquier destino</option><option>Marrakech</option><option>Casablanca</option><option>Fez</option><option>Rabat</option><option>Tánger</option><option>Errachidia</option><option>Ouarzazate</option><option>Merzouga</option><option>Agadir</option></select></div>
             <div><label for="bk-date" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Fecha de viaje</label><input id="bk-date" name="date" type="date" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white" /></div>
             <div><label for="bk-guests" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Viajeros</label><select id="bk-guests" name="guests" class="contact-input h-12 w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"><option value="">¿Cuántos viajeros?</option><option>1 viajero</option><option>2 viajeros</option><option>3-4 viajeros</option><option>5-8 viajeros</option><option>9 o más viajeros</option></select></div>
             <div class="sm:col-span-2"><label for="bk-message" class="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-600">Tu mensaje</label><textarea id="bk-message" name="message" rows="4" required placeholder="Cuéntanos qué te gustaría ver y hacer..." class="contact-input w-full rounded-xl border border-[#14100a]/15 bg-[#faf6ee] px-4 py-3 font-jost text-[15px] text-[#14100a] outline-none transition placeholder:text-gray-400 focus:border-gold-500 focus:bg-white"></textarea></div>

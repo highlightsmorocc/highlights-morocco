@@ -1,6 +1,6 @@
 # Highlights Morocco Tours
 
-> Highlights Morocco Tours is a private tour operator based in Marrakech, Morocco. It organises tailor-made private tours and day trips across the country with a private driver and a local guide who speaks English or Spanish. Specialities: Merzouga desert tours from Marrakech (2, 3 and 4 days), Sahara camel trekking and desert camps, imperial cities, and day trips from Marrakech, Fes, Ouarzazate and Merzouga. Quotes are free and without obligation.
+> Highlights Morocco Tours is a private tour operator based in Marrakech, Morocco. It organises tailor-made private tours, small shared group tours and day trips across the country with a private driver and a local guide who speaks English or Spanish. Specialities: Merzouga desert tours from Marrakech (2, 3 and 4 days), Sahara camel trekking and desert camps, imperial cities, and day trips from Marrakech, Fes, Ouarzazate and Merzouga. Quotes are free and without obligation.
 
 Website: https://www.highlightsmoroccotours.com/
 Email: contact@highlightsmoroccotours.com
@@ -25,23 +25,26 @@ Full content for AI assistants: https://www.highlightsmoroccotours.com/llms-full
 
 - Highlights Morocco Tours has been organising tours in Morocco for more than 8 years. It was founded by Moha, from the Moroccan desert, who started it to help travellers enjoy their holidays.
 - The guides are Moha, Hassan, Rachid and Brahim: all Amazigh (Berber), living in the desert. Each speaks one, two or three languages.
-- Tours are private, not shared: a private driver and a local guide, planned around the traveller's dates and pace.
-- Multi-day tours start from Marrakech, Casablanca, Fes, Rabat, Tangier, Errachidia and Agadir.
+- Tours are private by default: a private driver and a local guide, planned around the traveller's dates and pace. Travellers can also ask to join a shared tour. A small group is up to 8 people and a large group is up to 20.
+- Multi-day tours start from Marrakech, Casablanca, Fes, Rabat, Tangier, Errachidia, Ouarzazate and Agadir.
 - Day trips start from Marrakech, Fes, Ouarzazate, Merzouga and Agadir.
 - Merzouga desert tours from Marrakech last 2, 3 or 4 days and include a night in a Sahara desert camp.
-- Prices per person, from: all 3-day desert tours 249 EUR; all 4-day desert tours 349 EUR; all 5-day desert tours 489 EUR; 10-day Morocco tours 649 EUR; 8-day desert tour from Casablanca 749 EUR; 14-day tour from Casablanca 1,190 EUR. Quad rides in Merzouga from 50 EUR (1 person) or 60 EUR (2 people); buggy rides from 120 EUR. Other tours and activities are quoted on request. Final prices are confirmed in a free quote, with no obligation, through the contact form, email or WhatsApp.
+- Prices per person, from: 3-day desert tours 249 EUR (from Agadir on request); 4-day desert tours 349 EUR (family tour on request); 5-day tours between Marrakech and Tangier 489 EUR; 10-day Morocco tours 649 EUR; 8-day desert tour from Casablanca 749 EUR; 14-day tour from Casablanca 1,190 EUR. Quad rides in Merzouga from 50 EUR (1 person) or 60 EUR (2 people); buggy rides from 120 EUR. Other tours and activities are quoted on request. Final prices are confirmed in a free quote, with no obligation, through the contact form, email or WhatsApp.
 
 ## Pages
 
 - https://www.highlightsmoroccotours.com/
 - https://www.highlightsmoroccotours.com/about/
 - https://www.highlightsmoroccotours.com/about-morocco-tours/
-- https://www.highlightsmoroccotours.com/tours/
+- https://www.highlightsmoroccotours.com/tours/ (all tours compared in one table: length, start and finish, price per person)
 - https://www.highlightsmoroccotours.com/tours/from-marrakech/
 - https://www.highlightsmoroccotours.com/tours/2-day-marrakech-to-merzouga-desert-tour/
-- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-merzouga-desert-tour/
+- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-merzouga-desert-tour/ (private 3-day desert tour from Marrakech to Merzouga with a camel ride and a night in a Sahara camp, from €249 per person)
+- https://www.highlightsmoroccotours.com/tours/2-day-marrakech-to-zagora-desert-tour/ (private 2-day desert tour from Marrakech to Zagora with a night in a desert camp; price on request)
+- https://www.highlightsmoroccotours.com/tours/family-marrakech-to-merzouga-desert-tour/ (family desert tour from Marrakech to Merzouga, 4 or 5 days; price on request)
+- https://www.highlightsmoroccotours.com/tours/honeymoon-marrakech-to-merzouga-desert-tour/ (honeymoon desert tour from Marrakech to Merzouga: 3 days from €249 per person, 4 days from €349 per person)
 - https://www.highlightsmoroccotours.com/tours/4-day-marrakech-to-merzouga-desert-tour/ (private 4-day desert tour from Marrakech to Merzouga, from €349 per person)
-- https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-merzouga-desert-tour/ (private 5-day desert tour from Marrakech to Merzouga with two nights in a Sahara camp, from €489 per person)
+- https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-merzouga-desert-tour/ (private 5-day desert tour from Marrakech to Merzouga with two nights in a Sahara camp; ask for a free quote)
 - https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-marrakech/ (private 14-day Morocco tour from Marrakech)
 - https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-casablanca/ (private 14-day Morocco tour from Casablanca, from €1,190 per person)
 - https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-fes/ (private 14-day Morocco tour from Fes)
@@ -52,14 +55,14 @@ Full content for AI assistants: https://www.highlightsmoroccotours.com/llms-full
 - https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-fes/ (private 8-day Morocco tour from Fes)
 - https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-tangier/ (private 8-day Morocco tour from Tangier to Marrakech)
 - https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-rabat/ (private 8-day Morocco tour from Rabat)
-- https://www.highlightsmoroccotours.com/tours/3-day-errachidia-to-merzouga-desert-tour/ (private 3-day desert tour from Errachidia to Merzouga)
-- https://www.highlightsmoroccotours.com/tours/3-day-ouarzazate-to-merzouga-desert-tour/ (3-day Ouarzazate to Merzouga desert tour: private round trip through Skoura, the Dades Valley and the Todra Gorges, camel ride at sunset and two nights in a Sahara camp; price on request)
-- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-zagora-desert-tour/ (3-day Marrakech to Zagora desert tour: private round trip with Ait Ben Haddou, the Draa Valley, Tamegroute and two nights in a desert camp; price on request)
-- https://www.highlightsmoroccotours.com/tours/3-day-fes-to-merzouga-desert-tour/ (3-day Fes to Merzouga desert tour: private round trip from Fes across the Middle Atlas and the Ziz Valley, camel ride at sunset and two nights in a Sahara camp; price on request)
-- https://www.highlightsmoroccotours.com/tours/4-day-errachidia-to-marrakech-desert-tour/ (private 4-day one-way desert tour from Errachidia to Marrakech via Merzouga, Dades Valley and Ait Ben Haddou)
+- https://www.highlightsmoroccotours.com/tours/3-day-errachidia-to-merzouga-desert-tour/ (private 3-day desert tour from Errachidia to Merzouga; from €249 per person)
+- https://www.highlightsmoroccotours.com/tours/3-day-ouarzazate-to-merzouga-desert-tour/ (3-day Ouarzazate to Merzouga desert tour: private round trip through Skoura, the Dades Valley and the Todra Gorges, camel ride at sunset and two nights in a Sahara camp; from €249 per person)
+- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-zagora-desert-tour/ (3-day Marrakech to Zagora desert tour: private round trip with Ait Ben Haddou, the Draa Valley, Tamegroute and two nights in a desert camp; from €249 per person)
+- https://www.highlightsmoroccotours.com/tours/3-day-fes-to-merzouga-desert-tour/ (3-day Fes to Merzouga desert tour: private round trip from Fes across the Middle Atlas and the Ziz Valley, camel ride at sunset and two nights in a Sahara camp; from €249 per person)
+- https://www.highlightsmoroccotours.com/tours/4-day-errachidia-to-marrakech-desert-tour/ (private 4-day one-way desert tour from Errachidia to Marrakech via Merzouga, Dades Valley and Ait Ben Haddou; from €349 per person)
 - https://www.highlightsmoroccotours.com/tours/6-day-marrakech-to-merzouga-desert-tour/ (private 6-day tour from Marrakech with 3 nights in a Sahara camp at Merzouga, Dades Valley and Ouarzazate, returning to Marrakech; price on request)
-- https://www.highlightsmoroccotours.com/tours/5-day-tangier-to-marrakech-desert-tour/ (private 5-day one-way tour from Tangier to Marrakech via Chefchaouen, Fes, Merzouga with a night in a Sahara camp, and the Dades Valley; price on request)
-- https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-tangier-via-merzouga-desert-tour/ (5-day Marrakech to Tangier tour via Merzouga: private one-way route over the High Atlas, a camel ride and a night in a Sahara camp, Fes, Chefchaouen and Tangier; price on request)
+- https://www.highlightsmoroccotours.com/tours/5-day-tangier-to-marrakech-desert-tour/ (private 5-day one-way tour from Tangier to Marrakech via Chefchaouen, Fes, Merzouga with a night in a Sahara camp, and the Dades Valley; from €489 per person)
+- https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-tangier-via-merzouga-desert-tour/ (5-day Marrakech to Tangier tour via Merzouga: private one-way route over the High Atlas, a camel ride and a night in a Sahara camp, Fes, Chefchaouen and Tangier; from €489 per person)
 - https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-marrakech/ (private 10-day Morocco tour from Marrakech: Ait Ben Haddou, a Sahara camp night at Merzouga, Fes, Chefchaouen and Casablanca; from €649 per person)
 - https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-casablanca/ (private 10-day Morocco tour from Casablanca: Rabat, Chefchaouen, Fes, a Sahara camp night, Marrakech and Essaouira; from €649 per person)
 - https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-tangier/ (private 10-day one-way Morocco tour from Tangier to Marrakech: Chefchaouen, Fes, a Sahara camp night, the Dades Valley and Essaouira; from €649 per person)
@@ -81,8 +84,8 @@ Full content for AI assistants: https://www.highlightsmoroccotours.com/llms-full
 - https://www.highlightsmoroccotours.com/day-trips/draa-valley-day-trip-from-ouarzazate/ (private Draa Valley day trip from Ouarzazate)
 - https://www.highlightsmoroccotours.com/day-trips/erg-chebbi-dunes-sunrise-sunset-day-trip-merzouga/ (Erg Chebbi dunes sunrise/sunset day trip from Merzouga)
 - https://www.highlightsmoroccotours.com/day-trips/rissani-khamlia-desert-villages-day-trip-merzouga/ (Rissani and Khamlia desert villages day trip from Merzouga)
-- - https://www.highlightsmoroccotours.com/activities/marrakech/ (all activities in Marrakech: hot air balloon, Agafay desert, cooking class, hammam)
-https://www.highlightsmoroccotours.com/activities/hot-air-balloon-marrakech/ (hot air balloon ride over Marrakech at sunrise; price on request)
+- https://www.highlightsmoroccotours.com/activities/marrakech/ (all activities in Marrakech: hot air balloon, Agafay desert, cooking class, hammam)
+- https://www.highlightsmoroccotours.com/activities/hot-air-balloon-marrakech/ (hot air balloon ride over Marrakech at sunrise; price on request)
 - https://www.highlightsmoroccotours.com/activities/agafay-desert-quad-camel-dinner-marrakech/ (Agafay desert near Marrakech: quad, camel ride, sunset dinner)
 - https://www.highlightsmoroccotours.com/activities/moroccan-cooking-class-marrakech/ (Moroccan cooking class in Marrakech)
 - https://www.highlightsmoroccotours.com/activities/hammam-and-massage-marrakech/ (traditional hammam and massage in Marrakech)
@@ -94,12 +97,14 @@ https://www.highlightsmoroccotours.com/activities/hot-air-balloon-marrakech/ (ho
 - https://www.highlightsmoroccotours.com/day-trips/essaouira-day-trip-from-agadir/ (private Essaouira day trip from Agadir: about 175 km each way along the Atlantic coast; price on request)
 - https://www.highlightsmoroccotours.com/day-trips/taroudant-tiznit-day-trip-from-agadir/ (private Taroudant and Tiznit day trip from Agadir: walled towns, souks and silver; price on request)
 - https://www.highlightsmoroccotours.com/day-trips/paradise-valley-day-trip-from-agadir/ (private Paradise Valley day trip from Agadir: palm groves, rock pools and river walks; price on request)
-- - https://www.highlightsmoroccotours.com/activities/merzouga/ (all activities in Merzouga: camel trekking, desert camp, quad from €50, buggy from €120, 4x4 with nomads)
-https://www.highlightsmoroccotours.com/activities/quad-and-buggy-erg-chebbi-merzouga/ (quad and buggy in Merzouga: quad from €50 for 1 person or €60 for 2 people, buggy from €120, 1 hour)
+- https://www.highlightsmoroccotours.com/activities/merzouga/ (all activities in Merzouga: camel trekking, desert camp, quad from €50, buggy from €120, 4x4 with nomads)
+- https://www.highlightsmoroccotours.com/activities/quad-and-buggy-erg-chebbi-merzouga/ (quad and buggy in Merzouga: quad from €50 for 1 person or €60 for 2 people, buggy from €120, 1 hour)
 - https://www.highlightsmoroccotours.com/activities/desert-camp-overnight-bivouac-merzouga/ (overnight desert camp / bivouac at Erg Chebbi, Merzouga; price on request)
 - https://www.highlightsmoroccotours.com/activities/camel-trekking-erg-chebbi-merzouga/ (camel trekking in Erg Chebbi at sunrise or sunset)
 - https://www.highlightsmoroccotours.com/activities/4x4-excursion-with-nomads-merzouga/ (4x4 excursion with the nomads, half day)
 - https://www.highlightsmoroccotours.com/blog/
+- https://www.highlightsmoroccotours.com/blog/errachidia-to-merzouga/ (how to get from Errachidia to Merzouga, and the 3-day tour from Errachidia)
+- https://www.highlightsmoroccotours.com/blog/agadir-to-merzouga/ (how to get from Agadir to Merzouga, and the 3-day tour from Agadir)
 - https://www.highlightsmoroccotours.com/blog/excursions-from-marrakech-to-the-sahara/ (guide: Sahara excursions from Marrakech, 2/3/4-day options, route, best time, packing, FAQ)
 - https://www.highlightsmoroccotours.com/blog/7-day-morocco-itinerary/ (7-day itinerary: Marrakech, Sahara and Fes)
 - https://www.highlightsmoroccotours.com/blog/morocco-itineraries/ (best Morocco itineraries from 5 to 14 days, with links to each)

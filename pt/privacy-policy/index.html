@@ -364,7 +364,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
         if (f.elements._honey && f.elements._honey.value) return;
         const v = n => f.elements[n].value.trim();
         const data = {
-          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'),
+          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'), page: document.title, page_url: location.href.split('#')[0],
           subject: 'Highlights Morocco Tours | Novo pedido de orçamento de ' + v('name'), replyto: v('email'), access_key: '35be4eac-ed4e-4393-a2a8-f7c763de36b9', from_name: 'Highlights Morocco Tours website'
         };
         btn.disabled = true; btn.textContent = 'A enviar...';
@@ -376,6 +376,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
           if (!r.ok || j.success === false || j.success === 'false') throw new Error((j && j.message) ? String(j.message) : ('HTTP ' + r.status));
           show(true, '<strong>Obrigado!</strong> O seu pedido foi enviado. Responderemos o mais depressa possível.');
           f.reset();
+          if (window.hmTrack) window.hmTrack('generate_lead', { lead_placement: f.id });
         } catch (err) {
           const wa = 'https://wa.me/212668561321?text=' + encodeURIComponent('Olá, gostaria de pedir um orçamento. ' + v('message'));
           show(false, '<span class="block text-xs opacity-60">['+String((err&&err.message)||err).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})+']</span>'+'Não foi possível enviar a sua mensagem. Escreva-nos por <a class="font-semibold underline" href="' + wa + '" target="_blank" rel="noopener">WhatsApp</a> ou para <a class="font-semibold underline" href="mailto:contact@highlightsmoroccotours.com">contact@highlightsmoroccotours.com</a>.');
@@ -434,7 +435,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
         if (f.elements._honey && f.elements._honey.value) return;
         const v = n => f.elements[n].value.trim();
         const data = {
-          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'),
+          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'), page: document.title, page_url: location.href.split('#')[0],
           subject: 'Highlights Morocco Tours | Novo pedido de orçamento de ' + v('name'), replyto: v('email'), access_key: '35be4eac-ed4e-4393-a2a8-f7c763de36b9', from_name: 'Highlights Morocco Tours website'
         };
         btn.disabled = true; btn.textContent = 'A enviar...';
@@ -446,6 +447,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
           if (!r.ok || j.success === false || j.success === 'false') throw new Error((j && j.message) ? String(j.message) : ('HTTP ' + r.status));
           show(true, '<strong>Obrigado!</strong> O seu pedido foi enviado. Responderemos o mais depressa possível.');
           f.reset();
+          if (window.hmTrack) window.hmTrack('generate_lead', { lead_placement: f.id });
         } catch (err) {
           const wa = 'https://wa.me/212668561321?text=' + encodeURIComponent('Olá, gostaria de pedir um orçamento. ' + v('message'));
           show(false, '<span class="block text-xs opacity-60">['+String((err&&err.message)||err).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})+']</span>'+'Não foi possível enviar a sua mensagem. Escreva-nos por <a class="font-semibold underline" href="' + wa + '" target="_blank" rel="noopener">WhatsApp</a> ou para <a class="font-semibold underline" href="mailto:contact@highlightsmoroccotours.com">contact@highlightsmoroccotours.com</a>.');
@@ -472,5 +474,6 @@ y.onclick=function(){done('granted')};n.onclick=function(){done('denied')};r.app
 if(document.body)go();else document.addEventListener('DOMContentLoaded',go);})();
 </script>
 <!-- End cookie consent -->
+<script src="/public/hm-leads.js" defer></script>
 </body>
 </html>

@@ -753,6 +753,8 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
         </form>
       </div>
     </section>
+  <style>[data-mbar]{display:none}@media(max-width:767px){[data-mbar]{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:8px;padding:12px;background:#0b0b0b;border-top:1px solid rgba(212,175,55,.3)}[data-mbar] a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;font:700 13px/1.2 Jost,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-align:center}[data-mbar] a:first-child{border:1px solid rgba(255,255,255,.5);color:#fff}[data-mbar] a:last-child{color:#1a1305}body{padding-bottom:71px}}</style>
+  <div data-mbar><a href="https://wa.me/212668561321?text=Hello%2C%20I%20read%20your%20luxury%20Morocco%20tours%20guide%20and%20I%20would%20like%20a%20free%20quote" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i>WhatsApp</a><a href="#contact" data-book class="gold-btn">Get a Free Quote</a></div>
   </main>
 
   <!-- ============ FOOTER ============ -->
@@ -836,7 +838,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
         if (f.elements._honey && f.elements._honey.value) return;
         const v = n => f.elements[n].value.trim();
         const data = {
-          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'),
+          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'), page: document.title, page_url: location.href.split('#')[0],
           subject: 'Highlights Morocco Tours | New quote request from ' + v('name'), replyto: v('email'), access_key: '35be4eac-ed4e-4393-a2a8-f7c763de36b9', from_name: 'Highlights Morocco Tours website'
         };
         btn.disabled = true; btn.textContent = 'Sending...';
@@ -848,6 +850,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
           if (!r.ok || j.success === false || j.success === 'false') throw new Error((j && j.message) ? String(j.message) : ('HTTP ' + r.status));
           show(true, '<strong>Thank you!</strong> Your request has been sent. We will reply as soon as possible.');
           f.reset();
+          if (window.hmTrack) window.hmTrack('generate_lead', { lead_placement: f.id });
         } catch (err) {
           const wa = 'https://wa.me/212668561321?text=' + encodeURIComponent('Hello, I would like a quote. ' + v('message'));
           show(false, '<span class="block text-xs opacity-60">['+String((err&&err.message)||err).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})+']</span>'+'We could not send your message. Please write to us on <a class="font-semibold underline" href="' + wa + '" target="_blank" rel="noopener">WhatsApp</a> or at <a class="font-semibold underline" href="mailto:contact@highlightsmoroccotours.com">contact@highlightsmoroccotours.com</a>.');
@@ -906,7 +909,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
         if (f.elements._honey && f.elements._honey.value) return;
         const v = n => f.elements[n].value.trim();
         const data = {
-          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'),
+          name: v('name'), email: v('email'), whatsapp: v('phone'), destination: v('dest'), travel_date: v('date'), travellers: v('guests'), message: v('message'), page: document.title, page_url: location.href.split('#')[0],
           subject: 'Highlights Morocco Tours | New quote request from ' + v('name'), replyto: v('email'), access_key: '35be4eac-ed4e-4393-a2a8-f7c763de36b9', from_name: 'Highlights Morocco Tours website'
         };
         btn.disabled = true; btn.textContent = 'Sending...';
@@ -918,6 +921,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
           if (!r.ok || j.success === false || j.success === 'false') throw new Error((j && j.message) ? String(j.message) : ('HTTP ' + r.status));
           show(true, '<strong>Thank you!</strong> Your request has been sent. We will reply as soon as possible.');
           f.reset();
+          if (window.hmTrack) window.hmTrack('generate_lead', { lead_placement: f.id });
         } catch (err) {
           const wa = 'https://wa.me/212668561321?text=' + encodeURIComponent('Hello, I would like a quote. ' + v('message'));
           show(false, '<span class="block text-xs opacity-60">['+String((err&&err.message)||err).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})+']</span>'+'We could not send your message. Please write to us on <a class="font-semibold underline" href="' + wa + '" target="_blank" rel="noopener">WhatsApp</a> or at <a class="font-semibold underline" href="mailto:contact@highlightsmoroccotours.com">contact@highlightsmoroccotours.com</a>.');
@@ -926,7 +930,7 @@ addEventListener('keydown',function(e){if(e.key==='Escape')cl()});})();
         }
       });
     })();</script><!-- Cookie consent -->
-<style>#hm-ck{position:fixed;left:16px;bottom:16px;z-index:9998;max-width:420px;background:#0b0b0b;color:#fff;border:1px solid rgba(212,175,55,.5);border-radius:16px;padding:18px 20px;box-shadow:0 10px 40px rgba(0,0,0,.45);font:14px/1.55 Jost,system-ui,sans-serif}#hm-ck p{margin:0 0 12px;color:rgba(255,255,255,.82)}#hm-ck .hm-b{display:flex;gap:10px;flex-wrap:wrap}#hm-ck button{cursor:pointer;border-radius:999px;padding:9px 18px;font:600 13px Jost,system-ui,sans-serif;letter-spacing:.04em;border:1px solid rgba(212,175,55,.6);background:transparent;color:#e6c76b}#hm-ck .hm-pl{color:#e6c76b;text-decoration:underline}#hm-ck button.hm-y{background:linear-gradient(135deg,#f0d78a,#c9a43c);color:#14100a;border-color:transparent}@media(max-width:520px){#hm-ck{left:10px;right:10px;bottom:10px;max-width:none}}</style>
+<style>#hm-ck{position:fixed;left:16px;bottom:16px;z-index:9998;max-width:420px;background:#0b0b0b;color:#fff;border:1px solid rgba(212,175,55,.5);border-radius:16px;padding:18px 20px;box-shadow:0 10px 40px rgba(0,0,0,.45);font:14px/1.55 Jost,system-ui,sans-serif}#hm-ck p{margin:0 0 12px;color:rgba(255,255,255,.82)}#hm-ck .hm-b{display:flex;gap:10px;flex-wrap:wrap}#hm-ck button{cursor:pointer;border-radius:999px;padding:9px 18px;font:600 13px Jost,system-ui,sans-serif;letter-spacing:.04em;border:1px solid rgba(212,175,55,.6);background:transparent;color:#e6c76b}#hm-ck .hm-pl{color:#e6c76b;text-decoration:underline}#hm-ck button.hm-y{background:linear-gradient(135deg,#f0d78a,#c9a43c);color:#14100a;border-color:transparent}@media(max-width:520px){#hm-ck{left:10px;right:10px;bottom:10px;max-width:none}}@media(max-width:767px){#hm-ck{bottom:81px}}</style>
 <script>
 (function(){try{if(localStorage.getItem('hm_consent'))return}catch(e){}
 var L=(document.documentElement.lang||'en').slice(0,2);
@@ -944,5 +948,6 @@ y.onclick=function(){done('granted')};n.onclick=function(){done('denied')};r.app
 if(document.body)go();else document.addEventListener('DOMContentLoaded',go);})();
 </script>
 <!-- End cookie consent -->
+<script src="/public/hm-leads.js" defer></script>
 </body>
 </html>

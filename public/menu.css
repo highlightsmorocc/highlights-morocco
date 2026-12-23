@@ -33,8 +33,8 @@ a:hover>.hm-arrow{transform:translateX(5px)}
 .is-wide li a:hover{transform:translateX(4px)}
 .is-wide .hm-cities{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
 .is-wide .hm-all{margin-top:18px}
-.hm-feature{display:block;padding:28px;background:#f3eadb;color:var(--ink)}
-.hm-photo{display:block;overflow:hidden;aspect-ratio:4/3;margin-bottom:18px;border-radius:14px;background:#e6dccb}
+.hm-feature{--soft:rgba(255,255,255,.7);--accent:#ecd079;display:block;padding:28px;background:#0b0b0b;color:#fff}
+.hm-photo{display:block;overflow:hidden;aspect-ratio:4/3;margin-bottom:18px;border-radius:14px;background:#1d1a16}
 .hm-photo img{display:none;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .menu-item:is(:hover,:focus-within) .hm-photo img{display:block}
 .hm-feature:hover img{transform:scale(1.05)}

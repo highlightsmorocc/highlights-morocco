@@ -18,7 +18,7 @@ import re
 import sys
 from pathlib import Path
 
-VERSION = "1"
+VERSION = "2"
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ("en", "es", "pt", "it")
 

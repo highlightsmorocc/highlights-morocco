@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Site menu: single source for the header of every page, in EN/ES/PT/IT.
+"""Drop-down panels of the site menu: single source for every page, in EN/ES/PT/IT.
+
+Only the panels that open under About, Tours, Day Trips and Activities are
+written here (desktop panels and the lists of the mobile menu). The header
+itself stays as it is in each page.
 
 Edit the texts below, then run from the repository root:
 
-    python3 scripts/build_menu.py          # rewrite the header of every page
+    python3 scripts/build_menu.py          # rewrite the panels of every page
     python3 scripts/build_menu.py --check  # only report pages that are out of date
 
-Styles are in public/menu.css and behaviour in public/menu.js. After changing
-either of those, raise VERSION so browsers fetch the new file.
+Styles are in public/menu.css. After changing that file, raise VERSION so
+browsers fetch the new one.
 """
 import html
 import re
@@ -17,18 +21,6 @@ from pathlib import Path
 VERSION = "1"
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ("en", "es", "pt", "it")
-LANG_NAMES = {"en": "English", "es": "Español", "pt": "Português", "it": "Italiano"}
-
-UI = {
-    "en": dict(home="Highlights Morocco Tours, home", nav="Main navigation", open="Open menu", lang="Language",
-               cta="Free quote", cta_more="", cta_label="Free quote: tell us about your trip", offer="Offer", contact="Contact"),
-    "es": dict(home="Highlights Morocco Tours, inicio", nav="Navegación principal", open="Abrir menú", lang="Idioma",
-               cta="Presupuesto", cta_more=" gratis", cta_label="Presupuesto gratis: cuéntanos tu viaje", offer="Ofertas", contact="Contacto"),
-    "pt": dict(home="Highlights Morocco Tours, página inicial", nav="Navegação principal", open="Abrir menu", lang="Idioma",
-               cta="Orçamento", cta_more=" grátis", cta_label="Orçamento grátis: conte-nos a sua viagem", offer="Oferta", contact="Contacto"),
-    "it": dict(home="Highlights Morocco Tours, home page", nav="Navigazione principale", open="Apri il menu", lang="Lingua",
-               cta="Preventivo", cta_more=" gratis", cta_label="Preventivo gratis: raccontaci il tuo viaggio", offer="Offerta", contact="Contatti"),
-}
 
 
 def t(en, es, pt, it):
@@ -51,7 +43,7 @@ DEPARTING = t("Departing from", "Salidas desde", "Partidas de", "Partenze da")
 # Each group is (heading, heading link or None, [(path, title, line under it), ...]).
 MENU = [
     dict(
-        id="tours", path="/tours/", label=t("Tours", "Tours", "Tours", "Tour"),
+        id="tours", path="/tours/",
         groups=[(t("Private tours · 2 to 14 days", "Tours privados · de 2 a 14 días", "Tours privados · de 2 a 14 dias", "Tour privati · da 2 a 14 giorni"), None, [
             ("/tours/3-day-marrakech-to-merzouga-desert-tour/",
              t("3 days Marrakech to Merzouga", "3 días de Marrakech a Merzouga", "3 dias de Marrakech a Merzouga", "3 giorni da Marrakech a Merzouga"),
@@ -86,7 +78,7 @@ MENU = [
                      text=t("From Marrakech, at a relaxed pace.", "Desde Marrakech, a un ritmo tranquilo.", "Desde Marrakech, a um ritmo tranquilo.", "Da Marrakech, a ritmo rilassato.")),
     ),
     dict(
-        id="day-trips", path="/day-trips/", label=t("Day trips", "Excursiones", "Excursões", "Escursioni"),
+        id="day-trips", path="/day-trips/",
         groups=[(t("Private · back the same day", "Privadas · vuelta el mismo día", "Privadas · regresso no mesmo dia", "Private · rientro in giornata"), None, [
             ("/day-trips/ait-ben-haddou-day-trip-from-marrakech/", t("Ait Ben Haddou", "Ait Ben Haddou", "Ait Ben Haddou", "Ait Ben Haddou"),
              t("From Marrakech, UNESCO ksar", "Desde Marrakech, ksar de la UNESCO", "Desde Marrakech, ksar da UNESCO", "Da Marrakech, ksar UNESCO")),
@@ -113,7 +105,7 @@ MENU = [
                      text=t("Compare the day trips from the city.", "Compara las excursiones desde la ciudad.", "Compare as excursões desde a cidade.", "Confronta le escursioni dalla città.")),
     ),
     dict(
-        id="activities", path=None, label=t("Activities", "Actividades", "Atividades", "Attività"),
+        id="activities", path=None,
         groups=[
             (CITY["marrakech"], "/activities/marrakech/", [
                 ("/activities/hot-air-balloon-marrakech/", t("Hot air balloon", "Globo aerostático", "Balão de ar quente", "Mongolfiera"),
@@ -142,33 +134,7 @@ MENU = [
                      text=t("Dinner under the stars, sunrise in the dunes.", "Cena bajo las estrellas y amanecer en las dunas.", "Jantar sob as estrelas e nascer do sol nas dunas.", "Cena sotto le stelle e alba tra le dune.")),
     ),
     dict(
-        id="blog", path="/blog/", label=t("Travel guides", "Guías de viaje", "Guias de viagem", "Guide di viaggio"),
-        groups=[(t("Plan your trip", "Prepara tu viaje", "Prepare a sua viagem", "Prepara il viaggio"), None, [
-            ("/blog/best-time-to-visit-morocco/", t("Best time to visit", "Mejor época para viajar", "Melhor época para viajar", "Quando andare"),
-             t("Morocco month by month", "Marruecos mes a mes", "Marrocos mês a mês", "Il Marocco mese per mese")),
-            ("/blog/best-places-to-visit-in-morocco/", t("Best places to visit", "Mejores lugares", "Melhores lugares", "I posti migliori"),
-             t("Cities, coast and desert", "Ciudades, costa y desierto", "Cidades, costa e deserto", "Città, costa e deserto")),
-            ("/blog/morocco-desert-tours/", t("Desert tours", "Tours por el desierto", "Tours pelo deserto", "Tour nel deserto"),
-             t("Routes and how many days", "Rutas y cuántos días", "Rotas e quantos dias", "Itinerari e quanti giorni")),
-            ("/blog/merzouga-or-zagora/", t("Merzouga or Zagora", "Merzouga o Zagora", "Merzouga ou Zagora", "Merzouga o Zagora"),
-             t("Choose your desert", "Elige tu desierto", "Escolha o seu deserto", "Scegli il tuo deserto")),
-            ("/blog/morocco-tour-cost/", t("What a tour costs", "Cuánto cuesta un tour", "Quanto custa um tour", "Quanto costa un tour"),
-             t("Price guide", "Guía de precios", "Guia de preços", "Guida ai prezzi")),
-            ("/blog/is-morocco-safe-for-tourists/", t("Is Morocco safe?", "¿Es seguro Marruecos?", "Marrocos é seguro?", "Il Marocco è sicuro?"),
-             t("Practical safety guide", "Guía práctica de seguridad", "Guia prático de segurança", "Guida pratica alla sicurezza")),
-            ("/blog/morocco-visa-requirements/", t("Visa", "Visado", "Visto", "Visto"),
-             t("Entry requirements", "Requisitos de entrada", "Requisitos de entrada", "Requisiti di ingresso")),
-            ("/blog/morocco-travel-tips/", t("Travel tips", "Consejos de viaje", "Dicas de viagem", "Consigli di viaggio"),
-             t("SIM card, packing and etiquette", "SIM, equipaje y costumbres", "SIM, bagagem e etiqueta", "SIM, valigia ed etichetta")),
-        ])],
-        all=t("View all guides", "Ver todas las guías", "Ver todos os guias", "Vedi tutte le guide"),
-        feature=dict(path="/blog/morocco-itineraries/", img="menu-guides-camel-trek-dunes",
-                     eyebrow=t("Itineraries", "Itinerarios", "Itinerários", "Itinerari"),
-                     title=t("How many days do you have?", "¿Cuántos días tienes?", "Quantos dias tem?", "Quanti giorni hai?"),
-                     text=t("Routes through Morocco from 5 to 14 days.", "Rutas por Marruecos de 5 a 14 días.", "Rotas por Marrocos de 5 a 14 dias.", "Percorsi in Marocco da 5 a 14 giorni.")),
-    ),
-    dict(
-        id="about", path=None, label=t("About", "Nosotros", "Sobre nós", "Chi siamo"),
+        id="about", path=None,
         groups=[(None, None, [
             ("/about/", t("About us", "Quiénes somos", "Quem somos", "Chi siamo"),
              t("Our team in Marrakech", "Nuestro equipo en Marrakech", "A nossa equipa em Marrakech", "Il nostro team a Marrakech")),
@@ -180,83 +146,69 @@ MENU = [
     ),
 ]
 
-CHEVRON = '<svg class="hm-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg>'
 ARROW = '<svg class="hm-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>'
-GLOBE = '<svg class="hm-globe" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c4 3.6 4 8.8 0 12.4M8 1.8c-4 3.6-4 8.8 0 12.4"/></svg>'
 
 esc = lambda s: html.escape(s, quote=True)
 
 
-def build(lang, page, lang_links):
-    """Header HTML for one page. `page` is its path without the language prefix."""
-    ui = UI[lang]
+def panel(m, lang, page, mobile):
+    """One panel. `page` is the page's path without the language prefix."""
     url = lambda p: ("" if lang == "en" else "/" + lang) + p
     cur = lambda p: ' aria-current="page"' if p == page else ""
-
-    def panel(m):
-        out = []
-        wide = "feature" in m
-        out.append('<div class="hm-links">')
-        out.append('<div class="hm-groups%s">' % (" is-split" if len(m["groups"]) > 1 else ""))
-        for head, link, items in m["groups"]:
-            out.append('<div class="hm-group">')
-            if head and link:
-                out.append(f'<a class="hm-eyebrow" href="{url(link)}"{cur(link)}>{esc(head[lang])}{ARROW}</a>')
-            elif head:
-                out.append(f'<p class="hm-eyebrow">{esc(head[lang])}</p>')
-            out.append("<ul>")
-            for p, title, sub in items:
-                out.append(f'<li><a href="{url(p)}"{cur(p)}><b>{esc(title[lang])}</b><span>{esc(sub[lang])}</span></a></li>')
-            out.append("</ul></div>")
+    out = ['<div class="hm-links">', '<div class="hm-groups%s">' % (" is-split" if len(m["groups"]) > 1 else "")]
+    for head, link, items in m["groups"]:
+        out.append('<div class="hm-group">')
+        if link:
+            out.append(f'<a class="hm-eyebrow" href="{url(link)}"{cur(link)}>{esc(head[lang])}{ARROW}</a>')
+        elif head:
+            out.append(f'<p class="hm-eyebrow">{esc(head[lang])}</p>')
+        out.append("<ul>")
+        for p, title, sub in items:
+            out.append(f'<li><a href="{url(p)}"{cur(p)}><b>{esc(title[lang])}</b><span>{esc(sub[lang])}</span></a></li>')
+        out.append("</ul></div>")
+    out.append("</div>")
+    if m.get("cities"):
+        out.append(f'<div class="hm-cities"><span>{esc(DEPARTING[lang])}</span>')
+        for c in m["cities"]:
+            p = f'{m["path"]}from-{c}/'
+            out.append(f'<a href="{url(p)}"{cur(p)}>{esc(CITY[c][lang])}</a>')
         out.append("</div>")
-        if m.get("cities"):
-            out.append(f'<div class="hm-cities"><span>{esc(DEPARTING[lang])}</span>')
-            for c in m["cities"]:
-                p = f'{m["path"]}from-{c}/'
-                out.append(f'<a href="{url(p)}"{cur(p)}>{esc(CITY[c][lang])}</a>')
-            out.append("</div>")
-        if m.get("all"):
-            out.append(f'<a class="hm-all" href="{url(m["path"])}"{cur(m["path"])}>{esc(m["all"][lang])}{ARROW}</a>')
-        out.append("</div>")
-        if wide:
-            f = m["feature"]
-            out.append(f'<a class="hm-feature" href="{url(f["path"])}"><span class="hm-photo"><img src="/public/{f["img"]}.webp" alt="" width="600" height="400" loading="lazy" decoding="async" /></span>'
-                       f'<span class="hm-eyebrow">{esc(f["eyebrow"][lang])}</span><strong>{esc(f["title"][lang])}</strong><span class="hm-text">{esc(f["text"][lang])}</span></a>')
-        return f'<div class="hm-panel {"is-wide" if wide else "is-small"}" id="hm-{m["id"]}">{"".join(out)}</div>'
-
-    section = page.strip("/").split("/")[0]
-    if section in ("about-morocco", "about-morocco-tours"):
-        section = "about"
-    items = []
-    for m in MENU:
-        here = " is-current" if section == m["id"] else ""
-        items.append(f'<li class="hm-item{here}"><button type="button" class="hm-top" aria-expanded="false" aria-controls="hm-{m["id"]}">{esc(m["label"][lang])}{CHEVRON}</button>{panel(m)}</li>')
-    for key in ("offer", "contact"):
-        p = f"/{key}/"
-        here = " is-current" if p == page else ""
-        items.append(f'<li class="hm-item{here}"><a class="hm-top" href="{url(p)}"{cur(p)}>{esc(ui[key])}</a></li>')
-    langs = "".join(
-        f'<li><a href="{esc(lang_links[l])}" hreflang="{l}" lang="{l}"{" aria-current=" + chr(34) + "true" + chr(34) if l == lang else ""}><b>{LANG_NAMES[l]}</b><span>{l.upper()}</span></a></li>'
-        for l in LANGS)
-    items.append(f'<li class="hm-item hm-lang"><button type="button" class="hm-top" aria-expanded="false" aria-controls="hm-lang" aria-label="{esc(ui["lang"])}: {LANG_NAMES[lang]}">{GLOBE}{lang.upper()}{CHEVRON}</button>'
-                 f'<div class="hm-panel is-small" id="hm-lang"><ul>{langs}</ul></div></li>')
-    more = f'<span class="hm-long">{esc(ui["cta_more"])}</span>' if ui["cta_more"] else ""
-    return (
-        f'<header data-hdr2 class="hm-header"><div class="hm-bar">'
-        f'<a class="hm-brand" href="{url("/")}" aria-label="{esc(ui["home"])}"><span class="hm-emblem"><img src="/public/menu-emblem.webp" alt="" width="130" height="128" /></span>'
-        f'<span class="hm-name">Highlights<small>Morocco Tours</small></span></a>\n'
-        f'<nav id="mobile-menu" class="hm-nav hidden" aria-label="{esc(ui["nav"])}"><ul class="hm-list">\n' + "\n".join(items) +
-        f'\n</ul></nav>\n'
-        f'<a class="hm-wa" href="https://wa.me/212668561321" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>'
-        f'<a href="#book" data-book class="hm-cta" aria-label="{esc(ui["cta_label"])}"><span>{esc(ui["cta"])}{more}</span></a>'
-        f'<button id="menu-btn" type="button" class="hm-burger" aria-controls="mobile-menu" aria-expanded="false" aria-label="{esc(ui["open"])}"><i class="fas fa-bars" aria-hidden="true"></i></button>'
-        f'</div></header>')
+    if m.get("all"):
+        out.append(f'<a class="hm-all" href="{url(m["path"])}"{cur(m["path"])}>{esc(m["all"][lang])}{ARROW}</a>')
+    out.append("</div>")
+    f = m.get("feature")
+    if f and not mobile:
+        out.append(f'<a class="hm-feature" href="{url(f["path"])}"><span class="hm-photo"><img src="/public/{f["img"]}.webp" alt="" width="600" height="400" loading="lazy" decoding="async" /></span>'
+                   f'<span class="hm-eyebrow">{esc(f["eyebrow"][lang])}</span><strong>{esc(f["title"][lang])}</strong><span class="hm-text">{esc(f["text"][lang])}</span></a>')
+    body = "".join(out)
+    if mobile:
+        return f'<div class="hm-mobile">{body}</div><!-- /hm-{m["id"]} -->'
+    return f'<div class="menu-panel hm-panel {"is-wide" if f else "is-small"}"><div class="hm-box">{body}</div></div><!-- /hm-{m["id"]} -->'
 
 
 HEADER = re.compile(r"<header data-hdr2.*?</header>", re.S)
-ASSETS = f'<link rel="stylesheet" href="/public/menu.css?v={VERSION}" /><script src="/public/menu.js?v={VERSION}" defer></script>'
-# The first run replaces the old inline header styles; later runs replace the tags above.
-OLD_ASSETS = re.compile(r'<style data-hdr4>.*?</style>|<link rel="stylesheet" href="/public/menu\.css[^>]*><script src="/public/menu\.js[^>]*></script>', re.S)
+ASSETS = f'<link rel="stylesheet" href="/public/menu.css?v={VERSION}" />'
+OLD_ASSETS = re.compile(r'<link rel="stylesheet" href="/public/menu\.css[^>]*>')
+HEADER_STYLE = re.compile(r"<style data-hdr4>.*?</style>", re.S)
+# Each pattern matches a panel written by this script or, on a page that still has it, the old plain list.
+DESKTOP = re.compile(r'<div class="menu-panel hm-panel.*?<!-- /hm-[a-z-]+ -->|<div class="menu-panel absolute left-0.*?</ul>\s*</div>', re.S)
+MOBILE = re.compile(r'<div class="hm-mobile">.*?<!-- /hm-[a-z-]+ -->|<ul class="pb-3 pl-4.*?</ul>', re.S)
+
+
+def rebuild(header, lang, page, rel):
+    for pattern, mobile in ((DESKTOP, False), (MOBILE, True)):
+        seen = []
+
+        def swap(match):
+            first = re.search(r'href="(?:/(?:es|pt|it))?/([a-z0-9-]+)/', match[0])[1]
+            m = next(m for m in MENU if m["id"] == ("about" if first.startswith("about") else first))
+            seen.append(m["id"])
+            return panel(m, lang, page, mobile)
+
+        header = pattern.sub(swap, header)
+        if sorted(seen) != sorted(m["id"] for m in MENU):
+            sys.exit(f"{rel}: unexpected menu panels {seen}")
+    return header
 
 
 def main():
@@ -264,21 +216,15 @@ def main():
     changed = 0
     for f in sorted(ROOT.rglob("*.html")):
         old = f.read_bytes().decode("utf-8")
-        m = HEADER.search(old)
-        if not m:
+        if not HEADER.search(old):
             continue
         rel = f.relative_to(ROOT).as_posix()
         lang = rel[:2] if rel[:3] in ("es/", "pt/", "it/") else "en"
         page = "/" + rel[0 if lang == "en" else 3:].removesuffix("index.html")
-        links = {}
-        for tag in re.findall(r"<a [^>]*hreflang=[^>]*>", m.group(0)):
-            links[re.search(r'hreflang="([^"]*)"', tag)[1]] = html.unescape(re.search(r'href="([^"]*)"', tag)[1])
-        if set(links) != set(LANGS):
-            sys.exit(f"{rel}: language links not found in the header")
-        new, n = OLD_ASSETS.subn(lambda _: ASSETS, old)
+        new, n = HEADER_STYLE.subn(lambda m: m[0] + ASSETS, OLD_ASSETS.sub("", old))
         if n != 1:
-            sys.exit(f"{rel}: expected one place for the menu styles, found {n}")
-        new = HEADER.sub(lambda _: build(lang, page, links), new, count=1)
+            sys.exit(f"{rel}: expected one header style block, found {n}")
+        new = HEADER.sub(lambda m: rebuild(m[0], lang, page, rel), new, count=1)
         if new != old:
             changed += 1
             if check:

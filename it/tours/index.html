@@ -345,7 +345,8 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
 #book-modal{position:fixed;inset:0;z-index:100;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 16px;background:rgba(0,0,0,.7);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 #book-modal.open{display:flex}
 #book-modal .cl{position:absolute;right:14px;top:12px;z-index:5;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.06);color:#14100a;font-size:24px;line-height:1;cursor:pointer}
-</style><style data-orph>@media(min-width:640px) and (max-width:1023.98px){ul[data-orph]>li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 12px)}}@media(min-width:1024px){ul[data-orph="3"]>li:last-child:nth-child(3n+1){grid-column:2}ul[data-orph="4"]>li:last-child:nth-child(4n+1){grid-column:2/span 2;justify-self:center;width:calc(50% - 12px)}}</style></head>
+</style><style data-orph>@media(min-width:640px) and (max-width:1023.98px){ul[data-orph]>li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 12px)}}@media(min-width:1024px){ul[data-orph="3"]>li:last-child:nth-child(3n+1){grid-column:2}ul[data-orph="4"]>li:last-child:nth-child(4n+1){grid-column:2/span 2;justify-self:center;width:calc(50% - 12px)}}</style>  <link rel="stylesheet" href="/public/tour-finder.css?v=1" />
+</head>
 <body class="bg-[#0b0b0b] font-sans text-gray-800 antialiased">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K2WRCDPL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="#content" class="sr-only z-[60] rounded bg-white px-4 py-2 text-sm font-semibold text-gray-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Vai al contenuto</a>
@@ -432,10 +433,19 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
     </section>
     <section id="sahara-tours" class="bg-[#f6f1e8] px-5 py-20 sm:py-24" aria-labelledby="sahara-tours-title">
       <div class="mx-auto max-w-7xl">
-        <div class="mx-auto max-w-3xl text-center"><p class="mb-5 flex items-center justify-center gap-4 text-xs font-semibold uppercase tracking-[0.35em] text-gold-600 sm:text-[13px]"><span class="h-px w-10 bg-gold-500" aria-hidden="true"></span>Tour nel deserto del Sahara<span class="h-px w-10 bg-gold-500" aria-hidden="true"></span></p><h2 id="sahara-tours-title" class="font-display text-3xl font-semibold leading-tight text-[#14100a] sm:text-5xl">Tour nel Sahara <span class="italic text-gold-600">da Marrakech</span></h2><p id="geo-intro" class="mt-6 font-jost text-base leading-8 text-gray-600 sm:text-lg">Tour privati di 2, 3 e 4 giorni nel deserto, con autista, guida locale e una notte in un campo nel deserto.</p></div>
+        <div class="mx-auto max-w-3xl text-center"><p class="mb-5 flex items-center justify-center gap-4 text-xs font-semibold uppercase tracking-[0.35em] text-gold-600 sm:text-[13px]"><span class="h-px w-10 bg-gold-500" aria-hidden="true"></span>Tour nel deserto del Sahara<span class="h-px w-10 bg-gold-500" aria-hidden="true"></span></p><h2 id="sahara-tours-title" class="font-display text-3xl font-semibold leading-tight text-[#14100a] sm:text-5xl">Tour in Marocco <span class="italic text-gold-600">da 8 città</span></h2><p id="geo-intro" class="mt-6 font-jost text-base leading-8 text-gray-600 sm:text-lg">29 tour privati da 2 a 14 giorni, con autista e guida locale. Scegli la città di partenza e i giorni che hai.</p></div>
         <aside data-trip id="eclipse-2027" style="margin-top:3.5rem;background:linear-gradient(90deg,rgba(11,11,11,.96) 0%,rgba(11,11,11,.8) 50%,rgba(11,11,11,.15) 100%),#0b0b0b url(/public/total-solar-eclipse-morocco-2027-card-800.webp) right center/contain no-repeat" class="rounded-2xl border border-gold-400/40 bg-[#0b0b0b] p-6 text-white shadow-xl shadow-black/15 sm:p-8"><p class="font-display text-2xl font-semibold leading-snug text-white">Vivi l'eclissi con un viaggio privato da Tangeri</p><p class="mt-3 text-base leading-7 text-white/75">Scegli la base a Tangeri, Tetuan o Chefchaouen e il numero di giorni. Ti inviamo un preventivo gratuito.</p><a href="/it/tours/solar-eclipse-morocco-2027/" class="gold-btn mt-5 inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-[13px] font-bold uppercase tracking-[0.14em] text-[#1a1305] shadow-lg shadow-gold-500/20 transition hover:brightness-110">Vedi il viaggio per l'eclissi <svg viewBox="0 0 24 24" class="h-4 w-4 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></aside>
+        <!-- tour-finder -->
+        <noscript><style>.tf{display:none}</style></noscript>
+        <div class="tf" id="tour-finder" data-tour-finder role="group" aria-label="Trova il tuo tour">
+          <fieldset><legend>Da dove parti?</legend><div class="tf-row"><button type="button" class="tf-chip" data-filter="from" data-value="" aria-pressed="true">Qualsiasi città</button><button type="button" class="tf-chip" data-filter="from" data-value="marrakech" aria-pressed="false">Marrakech</button><button type="button" class="tf-chip" data-filter="from" data-value="casablanca" aria-pressed="false">Casablanca</button><button type="button" class="tf-chip" data-filter="from" data-value="fes" aria-pressed="false">Fès</button><button type="button" class="tf-chip" data-filter="from" data-value="rabat" aria-pressed="false">Rabat</button><button type="button" class="tf-chip" data-filter="from" data-value="tangier" aria-pressed="false">Tangeri</button><button type="button" class="tf-chip" data-filter="from" data-value="errachidia" aria-pressed="false">Errachidia</button><button type="button" class="tf-chip" data-filter="from" data-value="ouarzazate" aria-pressed="false">Ouarzazate</button><button type="button" class="tf-chip" data-filter="from" data-value="agadir" aria-pressed="false">Agadir</button></div></fieldset>
+          <fieldset><legend>Quanti giorni hai?</legend><div class="tf-row"><button type="button" class="tf-chip" data-filter="days" data-value="" aria-pressed="true">Qualsiasi durata</button><button type="button" class="tf-chip" data-filter="days" data-value="2-3" aria-pressed="false">da 2 a 3 giorni</button><button type="button" class="tf-chip" data-filter="days" data-value="4-5" aria-pressed="false">da 4 a 5 giorni</button><button type="button" class="tf-chip" data-filter="days" data-value="6-8" aria-pressed="false">da 6 a 8 giorni</button><button type="button" class="tf-chip" data-filter="days" data-value="10-14" aria-pressed="false">da 10 a 14 giorni</button></div></fieldset>
+          <div class="tf-foot"><p class="tf-count" data-count data-one="1 tour" data-many="{n} tour" role="status">29 tour</p><button type="button" class="tf-clear" data-clear hidden>Rimuovi filtri</button></div>
+        </div>
+        <div class="tf-none" data-tour-none hidden><p>Non abbiamo un itinerario fisso con questa combinazione, ma possiamo prepararlo per te. Scrivici e ti inviamo un preventivo gratuito.</p><a href="https://wa.me/212668561321" data-text="Ciao, cerco un tour in Marocco. Partenza: {city}. Durata: {days}. Potete inviarmi un preventivo?" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i>Chiedi su WhatsApp</a></div>
+        <!-- /tour-finder -->
         <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        <article id="tour-m2" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-m2" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="2">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/marrakech-merzouga-2-day-desert-tour-valley-kasbahs-800.webp" /><img src="/public/marrakech-merzouga-2-day-desert-tour-valley-kasbahs-800.jpg" alt="Palmeto e villaggio con kasbah sulla strada da Marrakech a Merzouga" width="800" height="476" loading="lazy" decoding="async" class="aspect-[2/1] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -450,7 +460,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-m3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-m3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="3">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/marrakech-merzouga-3-day-tour-ait-ben-haddou-800.webp" /><img src="/public/marrakech-merzouga-3-day-tour-ait-ben-haddou-800.jpg" alt="Il ksar di Ait Ben Haddou riflesso nell'acqua" width="800" height="592" loading="lazy" decoding="async" class="aspect-[2/1] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -465,7 +475,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-m4" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400 shadow-xl shadow-gold-500/20 ring-1 ring-gold-300/50">
+        <article id="tour-m4" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400 shadow-xl shadow-gold-500/20 ring-1 ring-gold-300/50" data-from="marrakech" data-days="4">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/marrakech-merzouga-4-day-sahara-camel-trek-800.webp" /><img src="/public/marrakech-merzouga-4-day-sahara-camel-trek-800.jpg" alt="Carovana di cammelli tra le dune di Erg Chebbi" width="800" height="533" loading="lazy" decoding="async" class="aspect-[2/1] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div><span class="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full gold-btn px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#1a1305] shadow-lg">&#9733; Il più richiesto</span>
@@ -480,7 +490,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-z2" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-z2" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="2">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/kasbah-palm-grove-ouarzazate-day-trips-morocco-800.webp" /><img src="/public/kasbah-palm-grove-ouarzazate-day-trips-morocco-800.jpg" alt="Kasbah tra le palme vicino a Ouarzazate" width="800" height="525" loading="lazy" decoding="async" class="aspect-[2/1] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -495,7 +505,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-fam" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-fam" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="4 5">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/family-tour-berber-village-atlas-mountains-morocco-960.webp" /><img src="/public/family-tour-berber-village-atlas-mountains-morocco-960.jpg" alt="Una guida e una famiglia davanti a un villaggio berbero sulle montagne dell'Atlante" width="960" height="720" loading="lazy" decoding="async" class="aspect-[2/1] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -510,7 +520,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-hon" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-hon" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="3 4">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/camel-trekking-sahara-desert-tips-before-booking-morocco-800.webp" /><img src="/public/camel-trekking-sahara-desert-tips-before-booking-morocco-800.jpg" alt="Viaggiatori in cammello tra le dune del Sahara" width="800" height="534" loading="lazy" decoding="async" class="aspect-[2/1] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -525,7 +535,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-fes" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-fes" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="3">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/marrakech-merzouga-4-day-sahara-camel-trek-800.webp" /><img src="/public/marrakech-merzouga-4-day-sahara-camel-trek-800.jpg" alt="Carovana di cammelli tra le dune di Erg Chebbi" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -540,7 +550,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-m8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-m8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="8">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-marrakech-jemaa-el-fnaa-morocco-800.webp" /><img src="/public/hero-marrakech-jemaa-el-fnaa-morocco-800.jpg" alt="Tour di 8 giorni in Marocco da Marrakech" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -555,7 +565,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-o3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-o3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="ouarzazate" data-days="3">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/travellers-ait-ben-haddou-bridge-morocco-800.webp" /><img src="/public/travellers-ait-ben-haddou-bridge-morocco-800.jpg" alt="Tour di 3 giorni da Ouarzazate a Merzouga nel deserto" width="800" height="600" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -570,7 +580,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-z3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-z3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="3">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/berber-nomad-tent-sahara-desert-morocco-800.webp" /><img src="/public/berber-nomad-tent-sahara-desert-morocco-800.jpg" alt="Tour di 3 giorni da Marrakech a Zagora nel deserto" width="800" height="534" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -585,7 +595,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-f3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-f3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="fes" data-days="3">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/guide-leading-camels-sahara-dunes-morocco-800.webp" /><img src="/public/guide-leading-camels-sahara-dunes-morocco-800.jpg" alt="Tour di 3 giorni da Fès a Merzouga nel deserto" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -600,7 +610,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-m6" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-m6" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="6">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/dades-gorges-road-card-crop-morocco-800.webp" /><img src="/public/dades-gorges-road-card-crop-morocco-800.jpg" alt="Tour di 6 giorni nel deserto da Marrakech a Merzouga" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -615,7 +625,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-t10" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-t10" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="tangier" data-days="10">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/fes-medina-souk-kaftans-brassware-morocco-800.webp" /><img src="/public/fes-medina-souk-kaftans-brassware-morocco-800.jpg" alt="Tour di 10 giorni in Marocco da Tangeri a Marrakech" width="800" height="718" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -630,7 +640,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-c10" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-c10" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="casablanca" data-days="10">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/fes-chouara-tanneries-leather-dye-pits-morocco-800.webp" /><img src="/public/fes-chouara-tanneries-leather-dye-pits-morocco-800.jpg" alt="Tour di 10 giorni in Marocco da Casablanca" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -645,7 +655,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-m10" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-m10" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="10">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/camel-caravan-sahara-dunes-travellers-morocco-800.webp" /><img src="/public/camel-caravan-sahara-dunes-travellers-morocco-800.jpg" alt="10 giorni in Marocco: tour privato da Marrakech" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -660,7 +670,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-t5" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-t5" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="tangier" data-days="5">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/macaque-monkeys-mother-babies-wildlife-800.webp" /><img src="/public/macaque-monkeys-mother-babies-wildlife-800.jpg" alt="Tour di 5 giorni da Tangeri a Marrakech" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -675,7 +685,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-m5t" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-m5t" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="5">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/donkey-rocky-gorge-southern-morocco-800.webp" /><img src="/public/donkey-rocky-gorge-southern-morocco-800.jpg" alt="Tour di 5 giorni da Marrakech a Tangeri via Merzouga" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -691,7 +701,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
           </div>
         </article>
         
-        <article id="tour-n8-e4m" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-e4m" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="errachidia" data-days="4">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/rissani-gate-arch-palm-tree-morocco-800.webp" /><img src="/public/rissani-gate-arch-palm-tree-morocco-800.jpg" alt="Tour di 4 giorni da Errachidia a Marrakech nel deserto" width="800" height="1067" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -706,7 +716,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-m14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-m14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="14">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/camel-trek-sahara-travellers-merzouga-morocco-800.webp" /><img src="/public/camel-trek-sahara-travellers-merzouga-morocco-800.jpg" alt="14 giorni in Marocco: tour privato da Marrakech" width="800" height="600" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -721,7 +731,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-c14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-c14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="casablanca" data-days="14">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/camel-caravan-erg-chebbi-dunes-sunset-merzouga-morocco-800.webp" /><img src="/public/camel-caravan-erg-chebbi-dunes-sunset-merzouga-morocco-800.jpg" alt="14 giorni in Marocco: tour privato da Casablanca" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -736,7 +746,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-f14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-f14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="fes" data-days="14">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/volubilis-roman-arch-day-trips-from-fes-morocco-800.webp" /><img src="/public/volubilis-roman-arch-day-trips-from-fes-morocco-800.jpg" alt="14 giorni in Marocco: tour privato da Fès" width="800" height="536" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -751,7 +761,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-t14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-t14" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="tangier" data-days="14">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/desert-camp-night-campfire-tents-merzouga-morocco-800.webp" /><img src="/public/desert-camp-night-campfire-tents-merzouga-morocco-800.jpg" alt="14 giorni in Marocco: tour privato da Tangeri" width="800" height="600" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -766,7 +776,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-m5" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-m5" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="marrakech" data-days="5">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-merzouga-erg-chebbi-dunes-morocco-800.webp" /><img src="/public/hero-merzouga-erg-chebbi-dunes-morocco-800.jpg" alt="Tour di 5 giorni da Marrakech a Merzouga nel deserto" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -781,7 +791,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-c8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-c8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="casablanca" data-days="8">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-casablanca-hassan-ii-mosque-morocco-800.webp" /><img src="/public/hero-casablanca-hassan-ii-mosque-morocco-800.jpg" alt="Tour di 8 giorni nel deserto del Marocco da Casablanca" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -796,7 +806,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-f8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-f8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="fes" data-days="8">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-fes-tanneries-morocco-800.webp" /><img src="/public/hero-fes-tanneries-morocco-800.jpg" alt="Tour di 8 giorni in Marocco da Fès" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -811,7 +821,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-t8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-t8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="tangier" data-days="8">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-tangier-cap-spartel-lighthouse-morocco-800.webp" /><img src="/public/hero-tangier-cap-spartel-lighthouse-morocco-800.jpg" alt="Tour di 8 giorni in Marocco da Tangeri" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -826,7 +836,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-r8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-r8" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="rabat" data-days="8">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-hassan-tower-rabat-morocco-tour-800.webp" /><img src="/public/hero-hassan-tower-rabat-morocco-tour-800.jpg" alt="Tour di 8 giorni in Marocco da Rabat" width="800" height="533" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -841,7 +851,7 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             </div>
           </div>
         </article>
-        <article id="tour-n8-e3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30">
+        <article id="tour-n8-e3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="errachidia" data-days="3">
           <div class="relative">
             <picture><source type="image/webp" srcset="/public/hero-errachidia-sahara-dunes-morocco-800.webp" /><img src="/public/hero-errachidia-sahara-dunes-morocco-800.jpg" alt="Tour di 3 giorni nel deserto da Errachidia a Merzouga" width="800" height="600" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
@@ -853,6 +863,22 @@ try{if(localStorage.getItem('hm_consent')==='granted'){gtag('consent','update',{
             <div class="relative z-10 mt-auto flex items-center gap-2 pt-5">
               <a href="/it/tours/3-day-errachidia-to-merzouga-desert-tour/" class="gold-btn inline-flex flex-1 items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[12px] font-bold uppercase tracking-[0.12em] text-[#1a1305] shadow-md shadow-gold-500/20 transition hover:brightness-110">Scopri il tour <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
               <a href="https://wa.me/212668561321?text=Salve%2C%20vorrei%20un%20preventivo%20per%20il%20Tour%20di%203%20giorni%20nel%20deserto%20da%20Errachidia%20a%20Merzouga" target="_blank" rel="noopener" aria-label="Chiedi di questo tour su WhatsApp" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-white transition hover:border-gold-300 hover:text-gold-300"><i class="fab fa-whatsapp text-base" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+        
+        <article id="tour-n8-a3" class="tour-card group relative flex flex-col overflow-hidden rounded-2xl border bg-[#0b0b0b] text-white border-gold-400/30 shadow-lg shadow-black/30" data-from="agadir" data-days="3">
+          <div class="relative">
+            <picture><source type="image/webp" srcset="/public/camel-trek-sahara-travellers-merzouga-morocco-800.webp" /><img src="/public/camel-trek-sahara-travellers-merzouga-morocco-800.jpg" alt="Tour di 3 giorni da Agadir a Merzouga nel deserto" width="800" height="600" loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" /></picture>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0b0b0b] via-black/10 to-transparent" aria-hidden="true"></div>
+            <span class="absolute bottom-3 left-4 inline-flex items-center gap-1.5 rounded-full bg-black/55 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur-sm">3 giorni · solo andata</span>
+          </div>
+          <div class="flex flex-1 flex-col p-5">
+            <h3 class="font-display text-lg font-semibold leading-snug text-white"><a href="/it/tours/3-day-agadir-to-merzouga-desert-tour/" class="transition hover:text-gold-300 after:absolute after:inset-0 after:z-0">Tour di 3 giorni da Agadir a Merzouga nel deserto</a></h3>
+            <p class="mt-2 font-jost text-sm leading-6 text-white/65">Tour privato di 3 giorni da Agadir a Merzouga via Taroudant, Ouarzazate e le gole del Todra: giro in cammello e una notte in campo. Preventivo gratuito.</p><p data-price="1" class="mt-2 font-jost text-base font-semibold text-gold-300">Prezzo su richiesta</p>
+            <div class="relative z-10 mt-auto flex items-center gap-2 pt-5">
+              <a href="/it/tours/3-day-agadir-to-merzouga-desert-tour/" class="gold-btn inline-flex flex-1 items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[12px] font-bold uppercase tracking-[0.12em] text-[#1a1305] shadow-md shadow-gold-500/20 transition hover:brightness-110">Scopri il tour <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+              <a href="https://wa.me/212668561321?text=Salve%2C%20vorrei%20un%20preventivo%20per%20il%20Tour%20di%203%20giorni%20da%20Agadir%20a%20Merzouga%20nel%20deserto" target="_blank" rel="noopener" aria-label="Chiedi di questo tour su WhatsApp" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-white transition hover:border-gold-300 hover:text-gold-300"><i class="fab fa-whatsapp text-base" aria-hidden="true"></i></a>
             </div>
           </div>
         </article>
@@ -1314,5 +1340,6 @@ if(document.body)go();else document.addEventListener('DOMContentLoaded',go);})()
 </script>
 <!-- End cookie consent -->
 <script src="/public/hm-leads.js" defer></script>
+  <script src="/public/tour-finder.js?v=1" defer></script>
 </body>
 </html>

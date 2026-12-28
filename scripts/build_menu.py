@@ -44,7 +44,7 @@ DEPARTING = t("Departing from", "Salidas desde", "Partidas de", "Partenze da")
 MENU = [
     dict(
         id="tours", path="/tours/",
-        groups=[(t("Private tours · 2 to 14 days", "Tours privados · de 2 a 14 días", "Tours privados · de 2 a 14 dias", "Tour privati · da 2 a 14 giorni"), None, [
+        groups=[(t("Private tours · 2 to 20 days", "Tours privados · de 2 a 20 días", "Tours privados · de 2 a 20 dias", "Tour privati · da 2 a 20 giorni"), None, [
             ("/tours/3-day-marrakech-to-merzouga-desert-tour/",
              t("3 days Marrakech to Merzouga", "3 días de Marrakech a Merzouga", "3 dias de Marrakech a Merzouga", "3 giorni da Marrakech a Merzouga"),
              t("Dunes, camels and a desert camp", "Dunas, camellos y campamento", "Dunas, camelos e acampamento", "Dune, cammelli e campo nel deserto")),

@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 VERSION = 1  # raise when public/tour-finder.css or .js changes
 CITIES = ['marrakech', 'casablanca', 'fes', 'rabat', 'tangier', 'errachidia', 'ouarzazate', 'agadir']
-RANGES = ['2-3', '4-5', '6-8', '10-14']
+RANGES = ['2-3', '4-5', '6-8', '10-14', '15-20']
 SPECIAL = {  # tours whose address does not say the length
     'family-marrakech-to-merzouga-desert-tour': ('marrakech', '4 5'),
     'honeymoon-marrakech-to-merzouga-desert-tour': ('marrakech', '3 4'),

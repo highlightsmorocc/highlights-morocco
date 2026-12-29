@@ -2,24 +2,24 @@
 
 > Highlights Morocco Tours is a private tour operator based in Marrakech, Morocco. It organises tailor-made private tours, small shared group tours and day trips across the country with a private driver and a local guide who speaks English or Spanish. Specialities: Merzouga desert tours from Marrakech (2, 3 and 4 days), Sahara camel trekking and desert camps, imperial cities, and day trips from Marrakech, Fes, Ouarzazate and Merzouga. Quotes are free and without obligation.
 
-Website: https://www.highlightsmoroccotours.com/
+Website: [Highlights Morocco Tours](https://www.highlightsmoroccotours.com/)
 Email: contact@highlightsmoroccotours.com
 Phone / WhatsApp: +212 668 561 321
 Base: Marrakech, Morocco
-Google reviews: https://share.google/wtjOB1BHPjBErLI3N
-Facebook: https://www.facebook.com/share/1cDBme3pjB/
-Languages: guides speak English and Spanish. The website is available in English, Spanish (https://www.highlightsmoroccotours.com/es/), Portuguese (https://www.highlightsmoroccotours.com/pt/) and Italian (https://www.highlightsmoroccotours.com/it/); every page has the same path under each language prefix.
-Full content for AI assistants: https://www.highlightsmoroccotours.com/llms-full.txt
+Google reviews: [Google reviews](https://share.google/wtjOB1BHPjBErLI3N)
+Facebook: [Facebook](https://www.facebook.com/share/1cDBme3pjB/)
+Languages: guides speak English and Spanish. The website is available in English, Spanish ([Highlights Morocco Tours en español](https://www.highlightsmoroccotours.com/es/)), Portuguese ([Highlights Morocco Tours em português](https://www.highlightsmoroccotours.com/pt/)) and Italian ([Highlights Morocco Tours in italiano](https://www.highlightsmoroccotours.com/it/)); every page has the same path under each language prefix.
+Full content for AI assistants: [llms-full.txt](https://www.highlightsmoroccotours.com/llms-full.txt)
 
 ## About
 
-- About us: https://www.highlightsmoroccotours.com/about/ (who Highlights Morocco Tours is, how we work, contact details)
-- About Morocco tours: https://www.highlightsmoroccotours.com/about-morocco-tours/ (guide to private Morocco tours, Sahara desert trips, best time to go, how many days, tips and FAQ)
-- https://www.highlightsmoroccotours.com/about-morocco/ (About Morocco: facts, culture, best time to visit, is Morocco safe, money, visas and what to see)
-- https://www.highlightsmoroccotours.com/morocco-group-tours/ (Morocco group tours and shared tours: join a small group or travel with friends and family on desert tours from Marrakech; free quote)
-- https://www.highlightsmoroccotours.com/morocco-tours-for-special-travellers/ (Morocco tours for special travellers: private tours adapted to reduced mobility, seniors, families with children, special diets and solo women; free quote)
-- https://www.highlightsmoroccotours.com/morocco-tour-packages/ (Morocco tour packages: private tours of 2 to 20 days from Marrakech, Fes, Casablanca and Tangier, from 249 EUR)
-- https://www.highlightsmoroccotours.com/luxury-morocco-tours/ (luxury Morocco tours: private bespoke journeys with driver and guide, riads, boutique hotels and a luxury desert camp in Merzouga; price on request)
+- [About us](https://www.highlightsmoroccotours.com/about/): who Highlights Morocco Tours is, how we work, contact details
+- [About Morocco tours](https://www.highlightsmoroccotours.com/about-morocco-tours/): guide to private Morocco tours, Sahara desert trips, best time to go, how many days, tips and FAQ
+- [About Morocco: facts, culture and travel tips](https://www.highlightsmoroccotours.com/about-morocco/): About Morocco: facts, culture, best time to visit, is Morocco safe, money, visas and what to see
+- [Morocco Group Tours & Small Group Tours](https://www.highlightsmoroccotours.com/morocco-group-tours/): Morocco group tours and shared tours: join a small group or travel with friends and family on desert tours from Marrakech; free quote
+- [Morocco Tours for Special Travellers](https://www.highlightsmoroccotours.com/morocco-tours-for-special-travellers/): Morocco tours for special travellers: private tours adapted to reduced mobility, seniors, families with children, special diets and solo women; free quote
+- [Morocco Tour Packages: Private Tours from 249 EUR](https://www.highlightsmoroccotours.com/morocco-tour-packages/): Morocco tour packages: private tours of 2 to 20 days from Marrakech, Fes, Casablanca and Tangier, from 249 EUR
+- [Craft Your Private Bespoke Luxury Morocco Expedition](https://www.highlightsmoroccotours.com/luxury-morocco-tours/): luxury Morocco tours: private bespoke journeys with driver and guide, riads, boutique hotels and a luxury desert camp in Merzouga; price on request
 
 ## Key facts
 
@@ -33,248 +33,248 @@ Full content for AI assistants: https://www.highlightsmoroccotours.com/llms-full
 
 ## Pages
 
-- https://www.highlightsmoroccotours.com/
-- https://www.highlightsmoroccotours.com/about/
-- https://www.highlightsmoroccotours.com/about-morocco-tours/
-- https://www.highlightsmoroccotours.com/tours/ (all tours compared in one table: length, start and finish, price per person)
-- https://www.highlightsmoroccotours.com/tours/from-marrakech/
-- https://www.highlightsmoroccotours.com/tours/2-day-marrakech-to-merzouga-desert-tour/
-- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-merzouga-desert-tour/ (private 3-day desert tour from Marrakech to Merzouga with a camel ride and a night in a Sahara camp, from €249 per person)
-- https://www.highlightsmoroccotours.com/tours/2-day-marrakech-to-zagora-desert-tour/ (private 2-day desert tour from Marrakech to Zagora with a night in a desert camp; price on request)
-- https://www.highlightsmoroccotours.com/tours/family-marrakech-to-merzouga-desert-tour/ (family desert tour from Marrakech to Merzouga, 4 or 5 days; price on request)
-- https://www.highlightsmoroccotours.com/tours/honeymoon-marrakech-to-merzouga-desert-tour/ (honeymoon desert tour from Marrakech to Merzouga: 3 days from €249 per person, 4 days from €349 per person)
-- https://www.highlightsmoroccotours.com/tours/4-day-marrakech-to-merzouga-desert-tour/ (private 4-day desert tour from Marrakech to Merzouga, from €349 per person)
-- https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-merzouga-desert-tour/ (private 5-day desert tour from Marrakech to Merzouga with two nights in a Sahara camp; ask for a free quote)
-- https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-marrakech/ (private 14-day Morocco tour from Marrakech)
-- https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-casablanca/ (private 14-day Morocco tour from Casablanca, from €1,190 per person)
-- https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-fes/ (private 14-day Morocco tour from Fes)
-- https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-tangier/ (private 14-day Morocco tour from Tangier)
-- https://www.highlightsmoroccotours.com/tours/20-day-morocco-tour-from-marrakech/ (private 20-day Morocco tour from Marrakech: Sahara, Fes, Chefchaouen, Tangier, Essaouira and Agadir; price on request)
-- https://www.highlightsmoroccotours.com/tours/20-day-morocco-tour-from-casablanca/ (private 20-day Morocco tour from Casablanca: Tangier, Chefchaouen, Fes, Sahara, Marrakech, Agadir and Essaouira; price on request)
-- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-fes-desert-tour/ (one-way private desert tour from Marrakech to Fes via Merzouga, from €249 per person)
-- https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-marrakech/ (private 8-day Morocco tour from Marrakech)
-- https://www.highlightsmoroccotours.com/tours/8-day-morocco-desert-tour-from-casablanca/ (private 8-day Morocco desert tour from Casablanca, from €749 per person)
-- https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-fes/ (private 8-day Morocco tour from Fes)
-- https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-tangier/ (private 8-day Morocco tour from Tangier to Marrakech)
-- https://www.highlightsmoroccotours.com/tours/solar-eclipse-morocco-2027/ (tailor-made private trip for the total solar eclipse of 2 August 2027: bases in Tangier, Tetouan or Chefchaouen, totality in Tangier from about 8:44 Morocco time (GMT) for about 4 min 50 s; from 3 days, price on request)
-- https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-rabat/ (private 8-day Morocco tour from Rabat)
-- https://www.highlightsmoroccotours.com/tours/3-day-errachidia-to-merzouga-desert-tour/ (private 3-day desert tour from Errachidia to Merzouga; from €249 per person)
-- https://www.highlightsmoroccotours.com/tours/3-day-ouarzazate-to-merzouga-desert-tour/ (3-day Ouarzazate to Merzouga desert tour: private round trip through Skoura, the Dades Valley and the Todra Gorges, camel ride at sunset and two nights in a Sahara camp; from €249 per person)
-- https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-zagora-desert-tour/ (3-day Marrakech to Zagora desert tour: private round trip with Ait Ben Haddou, the Draa Valley, Tamegroute and two nights in a desert camp; from €249 per person)
-- https://www.highlightsmoroccotours.com/tours/3-day-fes-to-merzouga-desert-tour/ (3-day Fes to Merzouga desert tour: private round trip from Fes across the Middle Atlas and the Ziz Valley, camel ride at sunset and two nights in a Sahara camp; from €249 per person)
-- https://www.highlightsmoroccotours.com/tours/4-day-errachidia-to-marrakech-desert-tour/ (private 4-day one-way desert tour from Errachidia to Marrakech via Merzouga, Dades Valley and Ait Ben Haddou; from €349 per person)
-- https://www.highlightsmoroccotours.com/tours/6-day-marrakech-to-merzouga-desert-tour/ (private 6-day tour from Marrakech with 3 nights in a Sahara camp at Merzouga, Dades Valley and Ouarzazate, returning to Marrakech; price on request)
-- https://www.highlightsmoroccotours.com/tours/5-day-tangier-to-marrakech-desert-tour/ (private 5-day one-way tour from Tangier to Marrakech via Chefchaouen, Fes, Merzouga with a night in a Sahara camp, and the Dades Valley; from €489 per person)
-- https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-tangier-via-merzouga-desert-tour/ (5-day Marrakech to Tangier tour via Merzouga: private one-way route over the High Atlas, a camel ride and a night in a Sahara camp, Fes, Chefchaouen and Tangier; from €489 per person)
-- https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-marrakech/ (private 10-day Morocco tour from Marrakech: Ait Ben Haddou, a Sahara camp night at Merzouga, Fes, Chefchaouen and Casablanca; from €649 per person)
-- https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-casablanca/ (private 10-day Morocco tour from Casablanca: Rabat, Chefchaouen, Fes, a Sahara camp night, Marrakech and Essaouira; from €649 per person)
-- https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-tangier/ (private 10-day one-way Morocco tour from Tangier to Marrakech: Chefchaouen, Fes, a Sahara camp night, the Dades Valley and Essaouira; from €649 per person)
-- https://www.highlightsmoroccotours.com/tours/from-casablanca/
-- https://www.highlightsmoroccotours.com/tours/from-fes/
-- https://www.highlightsmoroccotours.com/tours/from-rabat/
-- https://www.highlightsmoroccotours.com/tours/from-tangier/
-- https://www.highlightsmoroccotours.com/tours/from-errachidia/
-- https://www.highlightsmoroccotours.com/tours/from-agadir/ (private tours from Agadir: a 3-day Sahara tour to Merzouga and day trips to Marrakech, Essaouira, Taroudant and Tiznit, and Paradise Valley; price on request)
-- https://www.highlightsmoroccotours.com/tours/3-day-agadir-to-merzouga-desert-tour/ (private 3-day desert tour from Agadir to Merzouga via Taroudant, Ouarzazate and the Todra Gorges, ending in Marrakech; price on request)
-- https://www.highlightsmoroccotours.com/day-trips/
-- https://www.highlightsmoroccotours.com/day-trips/from-marrakech/
-- https://www.highlightsmoroccotours.com/day-trips/ourika-valley-day-trip-from-marrakech/ (private Ourika Valley day trip from Marrakech)
-- https://www.highlightsmoroccotours.com/day-trips/ouzoud-waterfalls-day-trip-from-marrakech/ (private Ouzoud Waterfalls day trip from Marrakech)
-- https://www.highlightsmoroccotours.com/day-trips/ait-ben-haddou-day-trip-from-marrakech/ (private Ait Ben Haddou day trip from Marrakech)
-- https://www.highlightsmoroccotours.com/day-trips/volubilis-meknes-day-trip-from-fes/ (private Volubilis and Meknes day trip from Fes)
-- https://www.highlightsmoroccotours.com/day-trips/chefchaouen-day-trip-from-tangier/ (private Chefchaouen day trip from Tangier: about 115 km each way, 4 to 5 hours in the blue city, hotel, port or station pick-up; price on request)
-- https://www.highlightsmoroccotours.com/day-trips/fes-medina-private-tour/ (private Fes medina tour)
-- https://www.highlightsmoroccotours.com/day-trips/ait-ben-haddou-day-trip-from-ouarzazate/ (private Ait Ben Haddou day trip from Ouarzazate)
-- https://www.highlightsmoroccotours.com/day-trips/draa-valley-day-trip-from-ouarzazate/ (private Draa Valley day trip from Ouarzazate)
-- https://www.highlightsmoroccotours.com/day-trips/erg-chebbi-dunes-sunrise-sunset-day-trip-merzouga/ (Erg Chebbi dunes sunrise/sunset day trip from Merzouga)
-- https://www.highlightsmoroccotours.com/day-trips/rissani-khamlia-desert-villages-day-trip-merzouga/ (Rissani and Khamlia desert villages day trip from Merzouga)
-- https://www.highlightsmoroccotours.com/activities/marrakech/ (all activities in Marrakech: hot air balloon, Agafay desert, cooking class, hammam)
-- https://www.highlightsmoroccotours.com/activities/hot-air-balloon-marrakech/ (hot air balloon ride over Marrakech at sunrise; price on request)
-- https://www.highlightsmoroccotours.com/activities/agafay-desert-quad-camel-dinner-marrakech/ (Agafay desert near Marrakech: quad, camel ride, sunset dinner)
-- https://www.highlightsmoroccotours.com/activities/moroccan-cooking-class-marrakech/ (Moroccan cooking class in Marrakech)
-- https://www.highlightsmoroccotours.com/activities/hammam-and-massage-marrakech/ (traditional hammam and massage in Marrakech)
-- https://www.highlightsmoroccotours.com/day-trips/from-fes/
-- https://www.highlightsmoroccotours.com/day-trips/from-ouarzazate/
-- https://www.highlightsmoroccotours.com/day-trips/from-merzouga/ (day trips and desert activities from Merzouga: quad from €50, buggy from €120, camel trekking, 4x4 excursion with nomads)
-- https://www.highlightsmoroccotours.com/day-trips/from-agadir/ (private day trips from Agadir: Marrakech, Essaouira, Taroudant and Tiznit, and Paradise Valley, each returning the same day)
-- https://www.highlightsmoroccotours.com/day-trips/marrakech-day-trip-from-agadir/ (private Marrakech day trip from Agadir: about 250 km each way, medina and Jemaa el-Fna; price on request)
-- https://www.highlightsmoroccotours.com/day-trips/essaouira-day-trip-from-agadir/ (private Essaouira day trip from Agadir: about 175 km each way along the Atlantic coast; price on request)
-- https://www.highlightsmoroccotours.com/day-trips/taroudant-tiznit-day-trip-from-agadir/ (private Taroudant and Tiznit day trip from Agadir: walled towns, souks and silver; price on request)
-- https://www.highlightsmoroccotours.com/day-trips/paradise-valley-day-trip-from-agadir/ (private Paradise Valley day trip from Agadir: palm groves, rock pools and river walks; price on request)
-- https://www.highlightsmoroccotours.com/activities/merzouga/ (all activities in Merzouga: camel trekking, desert camp, quad from €50, buggy from €120, 4x4 with nomads)
-- https://www.highlightsmoroccotours.com/activities/quad-and-buggy-erg-chebbi-merzouga/ (quad and buggy in Merzouga: quad from €50 for 1 person or €60 for 2 people, buggy from €120, 1 hour)
-- https://www.highlightsmoroccotours.com/activities/desert-camp-overnight-bivouac-merzouga/ (overnight desert camp / bivouac at Erg Chebbi, Merzouga; price on request)
-- https://www.highlightsmoroccotours.com/activities/camel-trekking-erg-chebbi-merzouga/ (camel trekking in Erg Chebbi at sunrise or sunset)
-- https://www.highlightsmoroccotours.com/activities/4x4-excursion-with-nomads-merzouga/ (4x4 excursion with the nomads, half day)
-- https://www.highlightsmoroccotours.com/blog/
-- https://www.highlightsmoroccotours.com/blog/errachidia-to-merzouga/ (how to get from Errachidia to Merzouga, and the 3-day tour from Errachidia)
-- https://www.highlightsmoroccotours.com/blog/agadir-to-merzouga/ (how to get from Agadir to Merzouga, and the 3-day tour from Agadir)
-- https://www.highlightsmoroccotours.com/blog/casablanca-to-sahara-desert/ (how to get from Casablanca to the Sahara dunes of Merzouga, days needed, and tours from €749 per person)
-- https://www.highlightsmoroccotours.com/blog/ouarzazate-to-merzouga/ (Ouarzazate to Merzouga: distance, stops, bus, and the 3-day tour from €249 per person)
-- https://www.highlightsmoroccotours.com/blog/rabat-tours/ (Rabat tours compared: city visits, day trips from Rabat, and the 8-day tour from Rabat)
-- https://www.highlightsmoroccotours.com/blog/excursions-from-marrakech-to-the-sahara/ (guide: Sahara excursions from Marrakech, 2/3/4-day options, route, best time, packing, FAQ)
-- https://www.highlightsmoroccotours.com/blog/7-day-morocco-itinerary/ (7-day itinerary: Marrakech, Sahara and Fes)
-- https://www.highlightsmoroccotours.com/blog/morocco-itineraries/ (best Morocco itineraries from 5 to 14 days, with links to each)
-- https://www.highlightsmoroccotours.com/blog/5-day-morocco-itinerary/ (5 days: Casablanca, Chefchaouen, Fes, Sahara, Marrakech)
-- https://www.highlightsmoroccotours.com/blog/6-day-morocco-itinerary/ (6 days from Casablanca with Rabat, Fes and the Sahara)
-- https://www.highlightsmoroccotours.com/blog/8-day-morocco-itinerary/ (8 days: imperial cities, Sahara and Marrakech)
-- https://www.highlightsmoroccotours.com/blog/9-day-morocco-itinerary/ (9 days with free days in Chefchaouen and the Sahara)
-- https://www.highlightsmoroccotours.com/blog/12-day-morocco-itinerary/ (12 days with Essaouira)
-- https://www.highlightsmoroccotours.com/blog/14-day-morocco-itinerary/ (14 days / 2 weeks across Morocco)
-- https://www.highlightsmoroccotours.com/blog/14-day-morocco-itinerary-from-rabat/ (14-day Morocco itinerary from Rabat)
-- https://www.highlightsmoroccotours.com/blog/moroccan-clothing-guide/ (Moroccan clothing guide: djellaba, kaftan, takchita, gandoura, babouche, what to wear in Morocco and where to buy)
-- https://www.highlightsmoroccotours.com/blog/morocco-visa-requirements/ (Morocco visa and entry requirements: who needs a visa, passport validity, the e-visa, 90-day stay and how to prepare)
-- https://www.highlightsmoroccotours.com/blog/ouzoud-waterfalls-morocco/ (Ouzoud Waterfalls in Morocco: how to get there from Marrakech, best time, boat ride, monkeys and tips)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-casablanca/ (things to do in Casablanca, Morocco: top 12 sights, a one-day plan, food, best time to visit and tips)
-- https://www.highlightsmoroccotours.com/blog/chefchaouen-blue-city-morocco/ (Chefchaouen, the blue city of Morocco: things to do, best time to visit, how to get there from Tangier, Fes and Marrakech, where to stay and tips)
-- https://www.highlightsmoroccotours.com/blog/hassan-ii-mosque-casablanca/ (Hassan II Mosque in Casablanca: guided tour times, ticket price, dress code, history, how to get there and visitor tips)
-- https://www.highlightsmoroccotours.com/blog/bahia-palace-marrakech/ (Bahia Palace in Marrakech: opening hours, entrance fee, history, what to see, how to get there, photo tips and nearby sights)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-rabat/ (things to do in Rabat, Morocco: Hassan Tower, Kasbah of the Udayas, Chellah, the medina and more, with a one-day plan, how to get there and the best time to visit.)
-- https://www.highlightsmoroccotours.com/blog/moroccan-mint-tea/ (moroccan mint tea explained: how to make it with gunpowder green tea and fresh mint, the teapot, the pouring ritual, etiquette and where to drink it in Morocco.)
-- https://www.highlightsmoroccotours.com/blog/moroccan-rugs-guide/ (moroccan rugs explained: Beni Ourain, Azilal, kilim and boucherouite, how to spot quality, where to buy in Marrakech and the Atlas, how to bargain and ship your rug home.)
-- https://www.highlightsmoroccotours.com/blog/hot-air-balloon-marrakech-guide/ (hot air balloon in Marrakech: how a sunrise flight works, the best time to go, what to wear, safety, cancellations, who it suits and how to book a ride over the Atlas.)
-- https://www.highlightsmoroccotours.com/blog/morocco-travel-tips/ (morocco travel tips for first-timers: SIM card and eSIM, what to pack, money, plugs, language, etiquette, bargaining and common mistakes, from a local tour company.)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-tangier/ (things to do in Tangier, Morocco: the medina, Kasbah, Cap Spartel, Caves of Hercules and Cafe Hafa, plus where it is, the weather, getting there and is it safe.)
-- https://www.highlightsmoroccotours.com/blog/tangier-to-chefchaouen/ (tangier to Chefchaouen: distance, travel time, bus, taxi and private driver options, the best stops on the way and a day trip plan to the blue city of Morocco.)
-- https://www.highlightsmoroccotours.com/blog/hotels-in-tangier/ (where to stay in Tangier, Morocco: the best areas, riads in the medina, seafront hotels, historic hotels, tips for choosing and how to book for your trip.)
-- https://www.highlightsmoroccotours.com/blog/moroccan-hammam-guide/ (moroccan hammam guide: what happens step by step, what to wear, etiquette, public hammam or spa, black soap and kessa scrub, and how to book a hammam in Marrakech.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-fes-desert-tour/ (marrakech to Fes desert tour in 3 days via Merzouga: route, day-by-day itinerary, price from 249 EUR per person, train and bus options, tips and how to book.)
-- https://www.highlightsmoroccotours.com/blog/activities-in-marrakech/ (best activities in Marrakech: hot air balloon at sunrise, Agafay desert with quad and camel, a Moroccan cooking class and a hammam, with tips to plan and book.)
-- https://www.highlightsmoroccotours.com/blog/luxury-morocco-travel-guide/ (luxury Morocco tours explained: what is included, riads and boutique hotels, a luxury desert camp in Merzouga, sample itineraries, best time and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/fes-medina-morocco/ (fes medina (Fes el-Bali): what to see, the Chouara tanneries, madrasas and souks, the best time and how to book a private guided tour. Price on request.)
-- https://www.highlightsmoroccotours.com/blog/ourika-valley-morocco/ (ourika Valley from Marrakech: how far it is, the Setti Fatma waterfalls, the best time, what to wear and how to book a private day trip. Price on request.)
-- https://www.highlightsmoroccotours.com/blog/agafay-desert-morocco/ (agafay Desert from Marrakech: how far it is, quad, camel ride and sunset dinner, the best time and how to book a private trip. Price on request.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-holidays/ (marrakech holidays: how many days, best time, where to stay and day trips, plus private tours from 249 euros. We do not sell flights. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-all-inclusive/ (morocco all inclusive: where the resorts are, best time, and how they compare with private tours from 249 euros. We do not sell resort packages. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/toubkal-trek/ (toubkal trek guide: 2-day route from Imlil, difficulty, best season, guide and gear, plus private transfers and tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/christmas-new-year-in-morocco/ (christmas and New Year in Morocco: where to go, weather, New Year's Eve ideas and private trips from 249 euros. Book desert camps and drivers early. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/asilah-morocco/ (asilah, Morocco guide: things to do, whitewashed medina, beaches, best time and how to get there from Tangier, plus private tours from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/ifrane-morocco/ (ifrane, Morocco guide: things to do, snow, cedar forest, weather and how to get there from Fes, plus private tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/where-to-stay-in-marrakech/ (where to stay in Marrakech: the best areas, riad or hotel, tips for choosing and booking, plus private tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-summer/ (morocco in summer: June, July and August weather, where to go, how to beat the heat and what to avoid, plus private tours from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/agadir-morocco/ (agadir, Morocco travel guide: things to do, beaches, weather and how to get there from Marrakech, plus private tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/skiing-in-morocco/ (skiing in Morocco: Oukaimeden, ski season, lifts, gear and the trip from Marrakech, plus private winter tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-ramadan/ (morocco in Ramadan 2027: dates, opening hours, food, etiquette and weather, plus private tours from 249 euros that run all month. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-november/ (morocco in November: weather by city, the Sahara in cooler weather, key dates and what to pack, plus private tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-october/ (morocco in October: weather by city, warm Sahara nights, key dates and what to pack, plus private tours from 249 euros. Get a free quote on WhatsApp.)
-- https://www.highlightsmoroccotours.com/blog/best-places-to-visit-in-morocco/ (best places to visit in Morocco: Marrakech, Fes, the Sahara, Chefchaouen and more, with days needed, when to go and private tours from 249 euros.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-may/ (morocco in May: weather by city, Eid al-Adha 2027, hot Sahara afternoons and what to pack, plus private tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-september/ (morocco in September: weather by city, the Sahara as the heat eases, key dates and what to pack, plus private tours from 249 euros. Get a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-april/ (morocco in April: weather by city, Easter crowds, green valleys, warm Sahara days and what to pack, plus private tours from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-january/ (morocco in January: weather by city, cold desert nights, Atlas snow, key dates and what to pack, plus private tours from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/saadian-tombs-marrakech/ (saadian Tombs in Marrakech: history, what to see, tickets, hours, best time and how to combine them with the Bahia Palace, plus private tours. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-february/ (morocco in February: weather by city, cold desert nights, Atlas snow and Ramadan 2027, plus private tours from 249 euros. Free quote, Highlights Morocco Tours.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-march/ (morocco in March: weather by city, warm Sahara days, Easter 28 March 2027 and the end of Ramadan, plus private tours from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/restaurants-in-marrakech/ (best restaurants in Marrakech: where to eat in the medina, Guéliz and Jemaa el-Fnaa, what to order, plus a cooking class and private tours. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-tour-packages-2027/ (morocco tour packages 2027: private desert tours from Marrakech, a private tour of Morocco from 249 euros, what is included, how the fixed price is set in a written quote and where to book. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/4x4-rental-morocco-without-driver/ (4x4 rental in Morocco without a driver: licence, insurance, roads and the desert, plus private tours with a driver from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-tours-from-portugal/ (morocco tours from Portugal with Highlights Morocco Tours: private trips from 249 euros, no visa for EU passports, flights from Lisbon and Porto, free quote.)
-- https://www.highlightsmoroccotours.com/blog/fes-tours/ (fes tours with Highlights Morocco Tours: private medina tours, Volubilis and Meknes day trips, and 3 to 14-day tours from Fes from 249 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/tangier-tours/ (tangier tours with Highlights Morocco Tours: private city and coast days, Chefchaouen, and 5 to 14-day tours from Tangier from 489 euros. Free quote, book direct.)
-- https://www.highlightsmoroccotours.com/blog/morocco-tours-from-usa/ (morocco tours from the USA with Highlights Morocco Tours: private trips from 249 euros, no visa for US passports, flights, payment and how to book direct.)
-- https://www.highlightsmoroccotours.com/blog/morocco-tours-from-spain/ (morocco tours from Spain: take the ferry from Tarifa to Tangier and join a private tour with driver and guide. Day trip or 5 to 14 days, from 489 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/imperial-cities-of-morocco-tour/ (imperial cities of Morocco tour: Rabat, Meknes, Fes and Marrakech in 8 to 10 days with a private driver and local guide. Route, prices from 649 euros and how to book.)
-- https://www.highlightsmoroccotours.com/blog/casablanca-tours/ (casablanca tours with a private driver and local guide: city visit with the Hassan II Mosque, Rabat and 8, 10 and 14-day routes from 649 euros. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/fes-to-marrakech-desert-tour/ (fes to Marrakech desert tour in 3 days: Middle Atlas, a night in the Sahara at Merzouga, Dades Valley and Ait Ben Haddou. Private driver and guide, from 249 euros.)
-- https://www.highlightsmoroccotours.com/blog/morocco-family-tour/ (morocco family tour with a private driver and local guide: best itineraries for kids, the desert night, ages, safety, what is included and how to book. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-highlights-tour/ (morocco highlights tour: the 8 places you should not miss, 3, 7, 10 and 14-day routes, private or small group, what is included, prices from 249 euros and how to book.)
-- https://www.highlightsmoroccotours.com/blog/zagora-desert-tour-from-marrakech/ (zagora desert tour from Marrakech: 2 and 3-day private tours through Ait Ben Haddou and the Draa Valley, a night in a desert camp, prices from 249 euros and how to book.)
-- https://www.highlightsmoroccotours.com/blog/religion-in-morocco/ (religion in Morocco explained: Islam as the state religion, the Jewish heritage, which mosques visitors can enter, Ramadan and holidays, and respectful tips for travellers.)
-- https://www.highlightsmoroccotours.com/blog/luxury-desert-camp-morocco/ (luxury desert camps in Morocco: Merzouga vs Erg Chigaga, what a luxury tent includes, what to ask before booking, best time and how to book a private tour with a free quote.)
-- https://www.highlightsmoroccotours.com/blog/viaje-a-marruecos-todo-incluido/ (all-inclusive trip to Morocco: what a private package includes and what it does not, prices from 249 euros, 3 to 10-day itineraries and how to book with a free quote.)
-- https://www.highlightsmoroccotours.com/blog/viaggio-organizzato-in-marocco/ (organised trip to Morocco: private, group or on your own, 3 to 10-day itineraries with the desert, prices from 249 euros and how to book with a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-private-driver/ (hire a private driver in Morocco: what is included, drive times between cities, driver or driver-guide, tips, and how to book a private tour with a free quote.)
-- https://www.highlightsmoroccotours.com/blog/excursiones-desde-marrakech/ (the best excursions from Marrakech: Essaouira, Ourika, Ouzoud, Agafay, the Atlas, Ait Ben Haddou and the Merzouga desert, with durations, tips and how to book privately.)
-- https://www.highlightsmoroccotours.com/blog/morocco-culture/ (moroccan culture explained: religion, languages, hospitality, food, crafts and music, etiquette tips for visitors, main festivals and how to live them on a private tour.)
-- https://www.highlightsmoroccotours.com/blog/morocco-high-speed-train/ (morocco's high-speed train Al Boraq: route Tangier to Casablanca, travel time, tickets, stations, tips, and how to combine the train with a private tour.)
-- https://www.highlightsmoroccotours.com/blog/best-beaches-in-morocco/ (the best beaches in Morocco: Essaouira, Agadir, Taghazout, Legzira, Oualidia and more, what each is good for, when to swim and how to add the coast to a private tour.)
-- https://www.highlightsmoroccotours.com/blog/facts-about-morocco/ (facts about Morocco: the key facts at a glance, 15 fun and surprising facts, what Morocco is known for and how to see it on a private tour.)
-- https://www.highlightsmoroccotours.com/blog/marruecos-en-7-dias/ (morocco in 7 days: 3 realistic routes (desert, imperial cities, Marrakech and coast), the classic route day by day, and how to book a private tour.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-souks/ (marrakech souks explained: the 8 main souks, a simple 3-hour route from Jemaa el-Fnaa, how to haggle, what to buy and how to avoid false guides.)
-- https://www.highlightsmoroccotours.com/blog/morocco-in-december/ (morocco in December: weather by city, how cold the Sahara nights are, where to go for sun, snow in the Atlas, what to pack and how to book a private winter tour.)
-- https://www.highlightsmoroccotours.com/blog/capital-de-marruecos/ (what is the capital of Morocco? Rabat. What Casablanca is, the 4 imperial cities (Rabat, Fes, Meknes and Marrakech), what to see in each and how to visit them on a private tour.)
-- https://www.highlightsmoroccotours.com/blog/ciudades-de-marruecos/ (cities in Morocco with a map: Marrakech, Fes, Rabat, Casablanca, Chefchaouen, Essaouira and more, what to see in each, how many days and how to plan your route on a private tour.)
-- https://www.highlightsmoroccotours.com/blog/que-ver-en-marruecos/ (what to see in Morocco: the 12 must-see places (Marrakech, Fes, the Sahara, Chefchaouen, Ait Ben Haddou and more), 3, 7 and 10-day routes and how to book a private tour.)
-- https://www.highlightsmoroccotours.com/blog/escapadas-a-marruecos/ (weekend trips and short breaks to Morocco: 2 to 5-day ideas, a weekend in Marrakech, the desert in 3 or 4 days, how to get there, prices from 249 EUR and how to book.)
-- https://www.highlightsmoroccotours.com/blog/viaje-alternativo-a-marruecos/ (alternative trip to Morocco: off the beaten path routes through the Draa Valley, the Atlas, the north and the coast, with an Amazigh guide and a private tour. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/todra-gorge-morocco/ (todra Gorge in Morocco: where it is, how to visit from Marrakech and Merzouga, the walk through the canyon, climbing, the best time and tours that include it.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-fes/ (marrakech to Fes: distance, travel time, train, bus, flight and private driver compared, plus the desert route via Merzouga and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/dades-valley-morocco/ (dades Valley in Morocco: the Valley of a Thousand Kasbahs, the Dades Gorges and their switchbacks, the Monkey Fingers walk, how to visit and the best time.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-essaouira/ (marrakech to Essaouira: distance, travel time, bus, shared taxi and private driver compared, whether a day trip works and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/imlil-morocco/ (imlil in the High Atlas: how to visit from Marrakech in a day, the easy walks, the Toubkal base, where to eat and stay, the best time and how to book.)
-- https://www.highlightsmoroccotours.com/blog/erg-chebbi-dunes/ (erg Chebbi dunes in Morocco: where they are, how to visit from Marrakech, camel rides, desert camps, quad and buggy, sunrise and sunset, and the best time to go.)
-- https://www.highlightsmoroccotours.com/blog/fes-to-chefchaouen/ (fes to Chefchaouen: distance, travel time, bus, shared taxi and private driver compared, whether a day trip works, the best stops and how to book.)
-- https://www.highlightsmoroccotours.com/blog/casablanca-to-fes/ (casablanca to Fes: distance, travel time, train, bus, shared taxi and private transfer compared, how to go from the airport and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/rabat-to-marrakech/ (rabat to Marrakech: distance, travel time, train, bus, shared taxi and private transfer compared, the stop in Casablanca and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/volubilis-day-trip-from-fes/ (volubilis day trip from Fes: the Roman ruins and mosaics, Moulay Idriss and Meknes, how long it takes, how to go, the best time and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-agadir/ (marrakech to Agadir: distance, travel time, bus, shared taxi and private driver compared, the stops on the way and how to book a private transfer.)
-- https://www.highlightsmoroccotours.com/blog/meknes-morocco/ (meknes in Morocco: the imperial city, Bab Mansour, the Moulay Ismail mausoleum and the medina, how to visit it as a day trip from Fes, and how to book.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-chefchaouen/ (marrakech to Chefchaouen: distance, travel time, train, bus, flight and private driver compared, the best route with stops and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/3-day-desert-tour-from-marrakech/ (3-day desert tour from Marrakech to Merzouga: day-by-day itinerary, private tour from 249 EUR, what is included, best time and how to book. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-private-tours/ (morocco private tours with your own driver and local guide: routes from 2 to 14 days, prices from 249 EUR, what is included and how to book. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-holidays-tour-packages/ (morocco holidays and tour packages from 249 EUR: private 3 to 14 day routes, what is included, prices, best time and how to choose and book. Free quote.)
-- https://www.highlightsmoroccotours.com/blog/luxury-trip-to-morocco-7-day-itinerary/ (plan a luxury trip to Morocco: a 7-day itinerary with riads, a luxury desert camp in Merzouga, private driver and guide, best time, stays and how to book.)
-- https://www.highlightsmoroccotours.com/blog/best-day-trips-from-marrakech/ (best day trips from Marrakech: Ourika Valley, Ouzoud Waterfalls, Ait Ben Haddou, Essaouira, the Agafay desert and the Atlas, with times, a comparison and how to book.)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-merzouga/ (things to do in Merzouga and Erg Chebbi: camel trekking, an overnight desert camp, quad and buggy from 50 EUR, a 4x4 with nomads, sunrise dunes and how to book.)
-- https://www.highlightsmoroccotours.com/blog/small-group-tours-morocco/ (small group tours in Morocco explained: shared vs private tours, who each suits, popular routes from Marrakech, what to check before booking and how to get a quote.)
-- https://www.highlightsmoroccotours.com/blog/2-day-desert-tour-from-marrakech/ (2-day tour from Marrakech to Merzouga (560 km) or Zagora (350 km): driving times, hour-by-hour first day, whether you arrive for sunset, what is included and how to book.)
-- https://www.highlightsmoroccotours.com/blog/moroccan-cooking-class-marrakech-guide/ (moroccan cooking class in Marrakech: what you cook, how it works step by step, tagine and spices, what to bring, for families and couples, and how to book.)
-- https://www.highlightsmoroccotours.com/blog/tangier-to-marrakech-tour/ (tangier to Marrakech private tour: 5-day and 8-day routes via Tetouan, Chefchaouen, Fes, the Sahara and Ait Ben Haddou, with itineraries, ferry arrivals and how to book.)
-- https://www.highlightsmoroccotours.com/blog/what-is-a-riad-marrakech/ (what is a riad in Marrakech? Meaning, layout, riad vs hotel, the best areas, what to expect, pools and heating, how to choose and book a riad stay with a local team.)
-- https://www.highlightsmoroccotours.com/blog/camel-riding-in-morocco/ (Camel riding in Morocco explained: best places (Merzouga, Zagora, Agafay), sunset or sunrise treks, one night in a desert camp, what to wear, safety and how to book.)
-- https://www.highlightsmoroccotours.com/blog/merzouga-desert-camp-guide/ (Merzouga desert camp guide: standard vs luxury camps, private tents, bathrooms, meals, the camel ride in, sunrise, best season and how to book your night in the Sahara.)
-- https://www.highlightsmoroccotours.com/blog/casablanca-to-marrakech/ (Casablanca to Marrakech: distance, travel time, train, bus, taxi and private transfer compared, from the airport, tips, and how to turn the trip into a private tour.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-merzouga/ (Marrakech to Merzouga explained: distance, driving time, bus, private driver and 2, 3 or 4-day tours, the route through the Atlas, stops and how to book.)
-- https://www.highlightsmoroccotours.com/blog/fes-to-merzouga/ (Fes to Merzouga explained: distance, driving time, bus, private driver and the 3-day desert tour via the Middle Atlas, Midelt and the Ziz Valley, with stops and how to book.)
-- https://www.highlightsmoroccotours.com/blog/desert-tours-from-marrakech/ (Desert tours from Marrakech compared: 2, 3 and 4-day Sahara tours to Merzouga or Zagora, what each includes, who they suit, the best season and how to book.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-to-casablanca/ (Marrakech to Casablanca: distance, travel time, train, bus, taxi and private transfer compared, how to reach Casablanca airport and how to book a private trip.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-tours/ (Book private Marrakech tours direct: day trips, Sahara desert tours from 249 EUR and multi-day routes, with a local guide, a free quote and WhatsApp support.)
-- https://www.highlightsmoroccotours.com/blog/sahara-desert-tours/ (Book private Sahara desert tours in Morocco: Merzouga and Zagora from Marrakech, Fes or Casablanca, from 249 EUR, with a local guide and a free quote.)
-- https://www.highlightsmoroccotours.com/blog/morocco-tours/ (Morocco tours compared: private tours from 2 to 14 days, desert, imperial cities and honeymoon routes, from 249 EUR, with a free quote and direct booking.)
-- https://www.highlightsmoroccotours.com/blog/morocco-travel-agency/ (Choosing a Morocco travel agency: local agency vs online marketplace, what to check, red flags, tours from 249 EUR and how to book direct from Marrakech.)
-- https://www.highlightsmoroccotours.com/blog/morocco-vacation-packages/ (Morocco vacation packages explained: 3 to 14-day private trips, what is included, flights, costs from 249 EUR and how to book direct with a local team.)
-- https://www.highlightsmoroccotours.com/blog/morocco-tour-guide/ (Hire a private Morocco tour guide: local guides for Marrakech, Fes and the Sahara, what to check, tours from 249 EUR and how to book direct.)
-- https://www.highlightsmoroccotours.com/blog/viaje-a-marruecos-barato/ (Cheap trip to Morocco: how to travel on a budget with private tours from 249 EUR, what to save on, what never to cut and how to book direct from Marrakech.)
-- https://www.highlightsmoroccotours.com/blog/languages-spoken-in-morocco/ (what languages are spoken in Morocco? Arabic, Darija, Amazigh, French, Spanish and English, which one travellers need, and useful Darija phrases for your trip.)
-- https://www.highlightsmoroccotours.com/blog/morocco-package-tours-guide/ (morocco package tours explained: what a package includes, private vs group, how to compare offers, sample routes from 2 to 14 days, from 249 EUR per person, and how to book.)
-- https://www.highlightsmoroccotours.com/blog/marrakech-weather/ (Marrakech weather by month: temperatures, rain, sunshine, what to pack, the best time to visit and how the weather changes in the Atlas, the desert and the coast)
-- https://www.highlightsmoroccotours.com/blog/where-is-morocco/ (where is Morocco: location on the world map, neighbours and borders, regions, main cities and distances, climate and how to get there)
-- https://www.highlightsmoroccotours.com/blog/what-time-is-it-in-morocco-now/ (what time is it in Morocco now: live clock, GMT all year since 20 September 2026, no more Ramadan time change, time differences with major cities, sunrise and sunset and opening hours)
-- https://www.highlightsmoroccotours.com/blog/solar-eclipse-morocco-2027/ (total solar eclipse of 2 August 2027 in Morocco: path of totality over Tangier and northern Morocco, duration, best places to watch, eclipse safety and trip planning)
-- https://www.highlightsmoroccotours.com/blog/atlas-mountains-day-trip-from-marrakech/ (atlas Mountains day trip from Marrakech: Ourika, Imlil, Ouzoud or Ait Ben Haddou compared by time and cost, a sample day, shared or private, and how to book.)
-- https://www.highlightsmoroccotours.com/blog/morocco-desert-tours/ (Morocco desert tours: best routes from Marrakech, Fes and Ouarzazate, how many days you need, desert camps, camel treks and what to check before you book)
-- https://www.highlightsmoroccotours.com/blog/jemaa-el-fnaa-marrakech/ (Jemaa el-Fnaa in Marrakech: what to see and eat, the best time to go, safety tips and how to enjoy the famous square, day and night)
-- https://www.highlightsmoroccotours.com/blog/snow-in-morocco/ (snow in Morocco: where and when it snows in the High Atlas, Oukaimeden and Ifrane, winter tips and how to plan a trip)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-ouarzazate/ (Ouarzazate, Morocco: things to do, how to get there from Marrakech, weather by season, where to stay and day trips to Ait Ben Haddou and the Draa Valley)
-- https://www.highlightsmoroccotours.com/blog/morocco-honeymoon/ (Morocco honeymoon: romantic ideas, a sample itinerary, best time to go and private honeymoon tour tips for couples)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-essaouira/ (things to do in Essaouira: 12 best experiences, the medina, ramparts, port, beach, kitesurfing and how to visit from Marrakech)
-- https://www.highlightsmoroccotours.com/blog/morocco-tour-cost/ (how much a Morocco tour costs: what changes the price, what is included, extras to budget for, how to compare quotes and private tours from 249 EUR)
-- https://www.highlightsmoroccotours.com/blog/agafay-desert-vs-sahara/ (Agafay desert vs Sahara: distance, scenery, activities and days needed, and which desert to choose from Marrakech)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-fes/ (things to do in Fes: 12 best experiences, a 2-day plan, day trips from Fes and practical tips)
-- https://www.highlightsmoroccotours.com/blog/morocco-currency-money-tipping/ (Morocco currency and tipping: the dirham, cash, ATMs, cards, exchange, tipping and money scams)
-- https://www.highlightsmoroccotours.com/blog/things-to-do-in-marrakech/ (things to do in Marrakech: 15 best experiences, a 3-day plan, day trips and practical tips)
-- https://www.highlightsmoroccotours.com/blog/marrakech-travel-guide/ (Marrakech travel guide: where to eat, what to wear, New Year Eve in Marrakech, Al Boraq first vs second class and tours from Marrakech)
-- https://www.highlightsmoroccotours.com/blog/moroccan-food-guide/ (Moroccan food guide: 15 dishes to try, street food, drinks, etiquette, vegetarian tips and cooking classes)
-- https://www.highlightsmoroccotours.com/blog/best-time-to-visit-morocco/ (best time to visit Morocco: season by season, month by month, by region, Ramadan and how to choose your dates)
-- https://www.highlightsmoroccotours.com/blog/is-morocco-safe-for-tourists/ (is Morocco safe for tourists: real risks, scams, solo women, health, emergency numbers and how a private tour helps)
-- https://www.highlightsmoroccotours.com/blog/best-morocco-tour-companies/ (best Morocco tour companies: 4 types of operator, shortlist method, quote comparison, prices and questions to ask)
-- https://www.highlightsmoroccotours.com/blog/how-to-choose-the-best-morocco-tour-company/ (how to choose the best Morocco tour company: 12-point checklist, red flags, private vs group tours, prices and questions to ask)
-- https://www.highlightsmoroccotours.com/blog/5-day-marrakech-itinerary/ (5 days in Marrakech with day trips and activities)
-- https://www.highlightsmoroccotours.com/blog/10-day-morocco-itinerary/ (10-day itinerary: imperial cities and Sahara)
-- https://www.highlightsmoroccotours.com/blog/merzouga-or-zagora/
-- https://www.highlightsmoroccotours.com/blog/ait-ben-haddou/
-- https://www.highlightsmoroccotours.com/blog/what-to-check-before-booking-a-sahara-tour/
-- https://www.highlightsmoroccotours.com/blog/ourika-ouzoud-or-ait-ben-haddou-day-trips/
-- https://www.highlightsmoroccotours.com/offer/
-- https://www.highlightsmoroccotours.com/contact/
+- [Highlights Morocco Tours](https://www.highlightsmoroccotours.com/)
+- [About Highlights Morocco Tours: private journeys, made in Marrakech](https://www.highlightsmoroccotours.com/about/)
+- [About Morocco Tours: your guide to the best private trips](https://www.highlightsmoroccotours.com/about-morocco-tours/)
+- [Private Morocco Tours for every journey](https://www.highlightsmoroccotours.com/tours/): all tours compared in one table: length, start and finish, price per person
+- [Morocco Packages from Marrakech](https://www.highlightsmoroccotours.com/tours/from-marrakech/)
+- [2-Day Marrakech to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/2-day-marrakech-to-merzouga-desert-tour/)
+- [3-Day Marrakech to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-merzouga-desert-tour/): private 3-day desert tour from Marrakech to Merzouga with a camel ride and a night in a Sahara camp, from €249 per person
+- [2-Day Marrakech to Zagora Desert Tour](https://www.highlightsmoroccotours.com/tours/2-day-marrakech-to-zagora-desert-tour/): private 2-day desert tour from Marrakech to Zagora with a night in a desert camp; price on request
+- [Family-Friendly Marrakech to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/family-marrakech-to-merzouga-desert-tour/): family desert tour from Marrakech to Merzouga, 4 or 5 days; price on request
+- [Honeymoon in Morocco: Marrakech to the Sahara](https://www.highlightsmoroccotours.com/tours/honeymoon-marrakech-to-merzouga-desert-tour/): honeymoon desert tour from Marrakech to Merzouga: 3 days from €249 per person, 4 days from €349 per person
+- [4-Day Marrakech to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/4-day-marrakech-to-merzouga-desert-tour/): private 4-day desert tour from Marrakech to Merzouga, from €349 per person
+- [5-Day Marrakech to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-merzouga-desert-tour/): private 5-day desert tour from Marrakech to Merzouga with two nights in a Sahara camp; ask for a free quote
+- [14 Days in Morocco: Private Tour from Marrakech](https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-marrakech/): private 14-day Morocco tour from Marrakech
+- [14 Days in Morocco: Private Tour from Casablanca](https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-casablanca/): private 14-day Morocco tour from Casablanca, from €1,190 per person
+- [14 Days in Morocco: Private Tour from Fes](https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-fes/): private 14-day Morocco tour from Fes
+- [14 Days in Morocco: Private Tour from Tangier](https://www.highlightsmoroccotours.com/tours/14-day-morocco-tour-from-tangier/): private 14-day Morocco tour from Tangier
+- [20 Days in Morocco: Private Tour from Marrakech](https://www.highlightsmoroccotours.com/tours/20-day-morocco-tour-from-marrakech/): private 20-day Morocco tour from Marrakech: Sahara, Fes, Chefchaouen, Tangier, Essaouira and Agadir; price on request
+- [20 Days in Morocco: Private Tour from Casablanca](https://www.highlightsmoroccotours.com/tours/20-day-morocco-tour-from-casablanca/): private 20-day Morocco tour from Casablanca: Tangier, Chefchaouen, Fes, Sahara, Marrakech, Agadir and Essaouira; price on request
+- [3-Day Marrakech to Fes Desert Tour](https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-fes-desert-tour/): one-way private desert tour from Marrakech to Fes via Merzouga, from €249 per person
+- [8-Day Morocco Tour from Marrakech](https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-marrakech/): private 8-day Morocco tour from Marrakech
+- [8-Day Morocco Desert Tour from Casablanca](https://www.highlightsmoroccotours.com/tours/8-day-morocco-desert-tour-from-casablanca/): private 8-day Morocco desert tour from Casablanca, from €749 per person
+- [8-Day Morocco Tour from Fes](https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-fes/): private 8-day Morocco tour from Fes
+- [8-Day Morocco Tour from Tangier](https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-tangier/): private 8-day Morocco tour from Tangier to Marrakech
+- [Solar Eclipse 2027 Morocco Tour](https://www.highlightsmoroccotours.com/tours/solar-eclipse-morocco-2027/): tailor-made private trip for the total solar eclipse of 2 August 2027: bases in Tangier, Tetouan or Chefchaouen, totality in Tangier from about 8:44 Morocco time (GMT) for about 4 min 50 s; from 3 days, price on request
+- [8-Day Morocco Tour from Rabat](https://www.highlightsmoroccotours.com/tours/8-day-morocco-tour-from-rabat/): private 8-day Morocco tour from Rabat
+- [3-Day Desert Tour from Errachidia to Merzouga](https://www.highlightsmoroccotours.com/tours/3-day-errachidia-to-merzouga-desert-tour/): private 3-day desert tour from Errachidia to Merzouga; from €249 per person
+- [3-Day Ouarzazate to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/3-day-ouarzazate-to-merzouga-desert-tour/): 3-day Ouarzazate to Merzouga desert tour: private round trip through Skoura, the Dades Valley and the Todra Gorges, camel ride at sunset and two nights in a Sahara camp; from €249 per person
+- [3-Day Marrakech to Zagora Desert Tour](https://www.highlightsmoroccotours.com/tours/3-day-marrakech-to-zagora-desert-tour/): 3-day Marrakech to Zagora desert tour: private round trip with Ait Ben Haddou, the Draa Valley, Tamegroute and two nights in a desert camp; from €249 per person
+- [3-Day Fes to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/3-day-fes-to-merzouga-desert-tour/): 3-day Fes to Merzouga desert tour: private round trip from Fes across the Middle Atlas and the Ziz Valley, camel ride at sunset and two nights in a Sahara camp; from €249 per person
+- [4-Day Errachidia to Marrakech Desert Tour](https://www.highlightsmoroccotours.com/tours/4-day-errachidia-to-marrakech-desert-tour/): private 4-day one-way desert tour from Errachidia to Marrakech via Merzouga, Dades Valley and Ait Ben Haddou; from €349 per person
+- [6-Day Marrakech to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/6-day-marrakech-to-merzouga-desert-tour/): private 6-day tour from Marrakech with 3 nights in a Sahara camp at Merzouga, Dades Valley and Ouarzazate, returning to Marrakech; price on request
+- [5-Day Tangier to Marrakech Tour](https://www.highlightsmoroccotours.com/tours/5-day-tangier-to-marrakech-desert-tour/): private 5-day one-way tour from Tangier to Marrakech via Chefchaouen, Fes, Merzouga with a night in a Sahara camp, and the Dades Valley; from €489 per person
+- [5-Day Marrakech to Tangier Tour via Merzouga](https://www.highlightsmoroccotours.com/tours/5-day-marrakech-to-tangier-via-merzouga-desert-tour/): 5-day Marrakech to Tangier tour via Merzouga: private one-way route over the High Atlas, a camel ride and a night in a Sahara camp, Fes, Chefchaouen and Tangier; from €489 per person
+- [10 Days in Morocco: Private Tour from Marrakech](https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-marrakech/): private 10-day Morocco tour from Marrakech: Ait Ben Haddou, a Sahara camp night at Merzouga, Fes, Chefchaouen and Casablanca; from €649 per person
+- [10-Day Morocco Tour from Casablanca](https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-casablanca/): private 10-day Morocco tour from Casablanca: Rabat, Chefchaouen, Fes, a Sahara camp night, Marrakech and Essaouira; from €649 per person
+- [10-Day Morocco Tour from Tangier to Marrakech](https://www.highlightsmoroccotours.com/tours/10-day-morocco-tour-from-tangier/): private 10-day one-way Morocco tour from Tangier to Marrakech: Chefchaouen, Fes, a Sahara camp night, the Dades Valley and Essaouira; from €649 per person
+- [Private Morocco Tours from Casablanca](https://www.highlightsmoroccotours.com/tours/from-casablanca/)
+- [Private Morocco Tours from Fes](https://www.highlightsmoroccotours.com/tours/from-fes/)
+- [Private Morocco Tours from Rabat](https://www.highlightsmoroccotours.com/tours/from-rabat/)
+- [Private Morocco Tours from Tangier](https://www.highlightsmoroccotours.com/tours/from-tangier/)
+- [Private Morocco Tours from Errachidia](https://www.highlightsmoroccotours.com/tours/from-errachidia/)
+- [Private Morocco Tours from Agadir](https://www.highlightsmoroccotours.com/tours/from-agadir/): private tours from Agadir: a 3-day Sahara tour to Merzouga and day trips to Marrakech, Essaouira, Taroudant and Tiznit, and Paradise Valley; price on request
+- [3-Day Agadir to Merzouga Desert Tour](https://www.highlightsmoroccotours.com/tours/3-day-agadir-to-merzouga-desert-tour/): private 3-day desert tour from Agadir to Merzouga via Taroudant, Ouarzazate and the Todra Gorges, ending in Marrakech; price on request
+- [Private Day Trips in Morocco](https://www.highlightsmoroccotours.com/day-trips/)
+- [Day Trips from Marrakech](https://www.highlightsmoroccotours.com/day-trips/from-marrakech/)
+- [Ourika Valley Day Trip from Marrakech](https://www.highlightsmoroccotours.com/day-trips/ourika-valley-day-trip-from-marrakech/): private Ourika Valley day trip from Marrakech
+- [Ouzoud Waterfalls Day Trip from Marrakech](https://www.highlightsmoroccotours.com/day-trips/ouzoud-waterfalls-day-trip-from-marrakech/): private Ouzoud Waterfalls day trip from Marrakech
+- [Ait Ben Haddou Day Trip from Marrakech](https://www.highlightsmoroccotours.com/day-trips/ait-ben-haddou-day-trip-from-marrakech/): private Ait Ben Haddou day trip from Marrakech
+- [Volubilis and Meknes Day Trip from Fes](https://www.highlightsmoroccotours.com/day-trips/volubilis-meknes-day-trip-from-fes/): private Volubilis and Meknes day trip from Fes
+- [Chefchaouen Day Trip from Tangier](https://www.highlightsmoroccotours.com/day-trips/chefchaouen-day-trip-from-tangier/): private Chefchaouen day trip from Tangier: about 115 km each way, 4 to 5 hours in the blue city, hotel, port or station pick-up; price on request
+- [Fes Medina Private Tour](https://www.highlightsmoroccotours.com/day-trips/fes-medina-private-tour/): private Fes medina tour
+- [Ait Ben Haddou Day Trip from Ouarzazate](https://www.highlightsmoroccotours.com/day-trips/ait-ben-haddou-day-trip-from-ouarzazate/): private Ait Ben Haddou day trip from Ouarzazate
+- [Draa Valley Day Trip from Ouarzazate](https://www.highlightsmoroccotours.com/day-trips/draa-valley-day-trip-from-ouarzazate/): private Draa Valley day trip from Ouarzazate
+- [Erg Chebbi Dunes at Sunrise or Sunset](https://www.highlightsmoroccotours.com/day-trips/erg-chebbi-dunes-sunrise-sunset-day-trip-merzouga/): Erg Chebbi dunes sunrise/sunset day trip from Merzouga
+- [Desert Villages and Oases Day Trip from Merzouga](https://www.highlightsmoroccotours.com/day-trips/rissani-khamlia-desert-villages-day-trip-merzouga/): Rissani and Khamlia desert villages day trip from Merzouga
+- [Activities in Marrakech](https://www.highlightsmoroccotours.com/activities/marrakech/): all activities in Marrakech: hot air balloon, Agafay desert, cooking class, hammam
+- [Hot Air Balloon over Marrakech](https://www.highlightsmoroccotours.com/activities/hot-air-balloon-marrakech/): hot air balloon ride over Marrakech at sunrise; price on request
+- [Agafay Desert from Marrakech](https://www.highlightsmoroccotours.com/activities/agafay-desert-quad-camel-dinner-marrakech/): Agafay desert near Marrakech: quad, camel ride, sunset dinner
+- [Moroccan Cooking Class in Marrakech](https://www.highlightsmoroccotours.com/activities/moroccan-cooking-class-marrakech/): Moroccan cooking class in Marrakech
+- [Hammam and Massage in Marrakech](https://www.highlightsmoroccotours.com/activities/hammam-and-massage-marrakech/): traditional hammam and massage in Marrakech
+- [Day Trips from Fes](https://www.highlightsmoroccotours.com/day-trips/from-fes/)
+- [Day Trips from Ouarzazate](https://www.highlightsmoroccotours.com/day-trips/from-ouarzazate/)
+- [Day Trips from Merzouga](https://www.highlightsmoroccotours.com/day-trips/from-merzouga/): day trips and desert activities from Merzouga: quad from €50, buggy from €120, camel trekking, 4x4 excursion with nomads
+- [Day Trips from Agadir](https://www.highlightsmoroccotours.com/day-trips/from-agadir/): private day trips from Agadir: Marrakech, Essaouira, Taroudant and Tiznit, and Paradise Valley, each returning the same day
+- [Marrakech Day Trip from Agadir](https://www.highlightsmoroccotours.com/day-trips/marrakech-day-trip-from-agadir/): private Marrakech day trip from Agadir: about 250 km each way, medina and Jemaa el-Fna; price on request
+- [Essaouira Day Trip from Agadir](https://www.highlightsmoroccotours.com/day-trips/essaouira-day-trip-from-agadir/): private Essaouira day trip from Agadir: about 175 km each way along the Atlantic coast; price on request
+- [Taroudant and Tiznit Day Trip from Agadir](https://www.highlightsmoroccotours.com/day-trips/taroudant-tiznit-day-trip-from-agadir/): private Taroudant and Tiznit day trip from Agadir: walled towns, souks and silver; price on request
+- [Paradise Valley Day Trip from Agadir](https://www.highlightsmoroccotours.com/day-trips/paradise-valley-day-trip-from-agadir/): private Paradise Valley day trip from Agadir: palm groves, rock pools and river walks; price on request
+- [Activities in Merzouga](https://www.highlightsmoroccotours.com/activities/merzouga/): all activities in Merzouga: camel trekking, desert camp, quad from €50, buggy from €120, 4x4 with nomads
+- [Quad and Buggy in the Dunes](https://www.highlightsmoroccotours.com/activities/quad-and-buggy-erg-chebbi-merzouga/): quad and buggy in Merzouga: quad from €50 for 1 person or €60 for 2 people, buggy from €120, 1 hour
+- [Overnight Desert Camp in the Sahara](https://www.highlightsmoroccotours.com/activities/desert-camp-overnight-bivouac-merzouga/): overnight desert camp / bivouac at Erg Chebbi, Merzouga; price on request
+- [Camel Trekking in Erg Chebbi](https://www.highlightsmoroccotours.com/activities/camel-trekking-erg-chebbi-merzouga/): camel trekking in Erg Chebbi at sunrise or sunset
+- [4x4 Excursion with the Nomads](https://www.highlightsmoroccotours.com/activities/4x4-excursion-with-nomads-merzouga/): 4x4 excursion with the nomads, half day
+- [Morocco Travel Guides](https://www.highlightsmoroccotours.com/blog/)
+- [Errachidia to Merzouga](https://www.highlightsmoroccotours.com/blog/errachidia-to-merzouga/): how to get from Errachidia to Merzouga, and the 3-day tour from Errachidia
+- [Agadir to Merzouga](https://www.highlightsmoroccotours.com/blog/agadir-to-merzouga/): how to get from Agadir to Merzouga, and the 3-day tour from Agadir
+- [Casablanca to the Sahara Desert](https://www.highlightsmoroccotours.com/blog/casablanca-to-sahara-desert/): how to get from Casablanca to the Sahara dunes of Merzouga, days needed, and tours from €749 per person
+- [Ouarzazate to Merzouga](https://www.highlightsmoroccotours.com/blog/ouarzazate-to-merzouga/): Ouarzazate to Merzouga: distance, stops, bus, and the 3-day tour from €249 per person
+- [Rabat Tours](https://www.highlightsmoroccotours.com/blog/rabat-tours/): Rabat tours compared: city visits, day trips from Rabat, and the 8-day tour from Rabat
+- [Excursions from Marrakech to the Sahara](https://www.highlightsmoroccotours.com/blog/excursions-from-marrakech-to-the-sahara/): guide: Sahara excursions from Marrakech, 2/3/4-day options, route, best time, packing, FAQ
+- [7-Day Morocco Itinerary: Marrakech, Sahara and Fes](https://www.highlightsmoroccotours.com/blog/7-day-morocco-itinerary/): 7-day itinerary: Marrakech, Sahara and Fes
+- [Best Morocco Itineraries: 5 to 14 Days](https://www.highlightsmoroccotours.com/blog/morocco-itineraries/): best Morocco itineraries from 5 to 14 days, with links to each
+- [5-Day Morocco Itinerary: Casablanca to Marrakech via the Sahara](https://www.highlightsmoroccotours.com/blog/5-day-morocco-itinerary/): 5 days: Casablanca, Chefchaouen, Fes, Sahara, Marrakech
+- [6-Day Morocco Itinerary from Casablanca to Marrakech](https://www.highlightsmoroccotours.com/blog/6-day-morocco-itinerary/): 6 days from Casablanca with Rabat, Fes and the Sahara
+- [8-Day Morocco Itinerary: Imperial Cities, Sahara and Marrakech](https://www.highlightsmoroccotours.com/blog/8-day-morocco-itinerary/): 8 days: imperial cities, Sahara and Marrakech
+- [9-Day Morocco Itinerary: Free Days in Chefchaouen and the Sahara](https://www.highlightsmoroccotours.com/blog/9-day-morocco-itinerary/): 9 days with free days in Chefchaouen and the Sahara
+- [12-Day Morocco Itinerary: Imperial Cities, Sahara and Essaouira](https://www.highlightsmoroccotours.com/blog/12-day-morocco-itinerary/): 12 days with Essaouira
+- [14-Day Morocco Itinerary: Two Weeks Across Morocco](https://www.highlightsmoroccotours.com/blog/14-day-morocco-itinerary/): 14 days / 2 weeks across Morocco
+- [14-Day Morocco Itinerary from Rabat: Two Weeks](https://www.highlightsmoroccotours.com/blog/14-day-morocco-itinerary-from-rabat/): 14-day Morocco itinerary from Rabat
+- [Moroccan Clothing Guide: Djellaba, Kaftan and What to Wear](https://www.highlightsmoroccotours.com/blog/moroccan-clothing-guide/): Moroccan clothing guide: djellaba, kaftan, takchita, gandoura, babouche, what to wear in Morocco and where to buy
+- [Morocco visa: do you need one?](https://www.highlightsmoroccotours.com/blog/morocco-visa-requirements/): Morocco visa and entry requirements: who needs a visa, passport validity, the e-visa, 90-day stay and how to prepare
+- [Ouzoud Waterfalls, Morocco](https://www.highlightsmoroccotours.com/blog/ouzoud-waterfalls-morocco/): Ouzoud Waterfalls in Morocco: how to get there from Marrakech, best time, boat ride, monkeys and tips
+- [Things to do in Casablanca](https://www.highlightsmoroccotours.com/blog/things-to-do-in-casablanca/): things to do in Casablanca, Morocco: top 12 sights, a one-day plan, food, best time to visit and tips
+- [Chefchaouen, the blue city](https://www.highlightsmoroccotours.com/blog/chefchaouen-blue-city-morocco/): Chefchaouen, the blue city of Morocco: things to do, best time to visit, how to get there from Tangier, Fes and Marrakech, where to stay and tips
+- [Hassan II Mosque, Casablanca](https://www.highlightsmoroccotours.com/blog/hassan-ii-mosque-casablanca/): Hassan II Mosque in Casablanca: guided tour times, ticket price, dress code, history, how to get there and visitor tips
+- [Bahia Palace, Marrakech](https://www.highlightsmoroccotours.com/blog/bahia-palace-marrakech/): Bahia Palace in Marrakech: opening hours, entrance fee, history, what to see, how to get there, photo tips and nearby sights
+- [Things to do in Rabat](https://www.highlightsmoroccotours.com/blog/things-to-do-in-rabat/): things to do in Rabat, Morocco: Hassan Tower, Kasbah of the Udayas, Chellah, the medina and more, with a one-day plan, how to get there and the best time to visit.
+- [Moroccan mint tea: recipe and tradition](https://www.highlightsmoroccotours.com/blog/moroccan-mint-tea/): moroccan mint tea explained: how to make it with gunpowder green tea and fresh mint, the teapot, the pouring ritual, etiquette and where to drink it in Morocco.
+- [Moroccan rugs: how to buy the right one](https://www.highlightsmoroccotours.com/blog/moroccan-rugs-guide/): moroccan rugs explained: Beni Ourain, Azilal, kilim and boucherouite, how to spot quality, where to buy in Marrakech and the Atlas, how to bargain and ship your rug home.
+- [Hot air balloon in Marrakech](https://www.highlightsmoroccotours.com/blog/hot-air-balloon-marrakech-guide/): hot air balloon in Marrakech: how a sunrise flight works, the best time to go, what to wear, safety, cancellations, who it suits and how to book a ride over the Atlas.
+- [Morocco travel tips: SIM, packing and etiquette](https://www.highlightsmoroccotours.com/blog/morocco-travel-tips/): morocco travel tips for first-timers: SIM card and eSIM, what to pack, money, plugs, language, etiquette, bargaining and common mistakes, from a local tour company.
+- [Things to do in Tangier](https://www.highlightsmoroccotours.com/blog/things-to-do-in-tangier/): things to do in Tangier, Morocco: the medina, Kasbah, Cap Spartel, Caves of Hercules and Cafe Hafa, plus where it is, the weather, getting there and is it safe.
+- [Tangier to Chefchaouen](https://www.highlightsmoroccotours.com/blog/tangier-to-chefchaouen/): tangier to Chefchaouen: distance, travel time, bus, taxi and private driver options, the best stops on the way and a day trip plan to the blue city of Morocco.
+- [Where to stay in Tangier](https://www.highlightsmoroccotours.com/blog/hotels-in-tangier/): where to stay in Tangier, Morocco: the best areas, riads in the medina, seafront hotels, historic hotels, tips for choosing and how to book for your trip.
+- [Moroccan Hammam](https://www.highlightsmoroccotours.com/blog/moroccan-hammam-guide/): moroccan hammam guide: what happens step by step, what to wear, etiquette, public hammam or spa, black soap and kessa scrub, and how to book a hammam in Marrakech.
+- [Marrakech to Fes Desert Tour](https://www.highlightsmoroccotours.com/blog/marrakech-to-fes-desert-tour/): marrakech to Fes desert tour in 3 days via Merzouga: route, day-by-day itinerary, price from 249 EUR per person, train and bus options, tips and how to book.
+- [Best activities in Marrakech](https://www.highlightsmoroccotours.com/blog/activities-in-marrakech/): best activities in Marrakech: hot air balloon at sunrise, Agafay desert with quad and camel, a Moroccan cooking class and a hammam, with tips to plan and book.
+- [Luxury Morocco Tours](https://www.highlightsmoroccotours.com/blog/luxury-morocco-travel-guide/): luxury Morocco tours explained: what is included, riads and boutique hotels, a luxury desert camp in Merzouga, sample itineraries, best time and how to book a private trip.
+- [Fes Medina Private Tour](https://www.highlightsmoroccotours.com/blog/fes-medina-morocco/): fes medina (Fes el-Bali): what to see, the Chouara tanneries, madrasas and souks, the best time and how to book a private guided tour. Price on request.
+- [Ourika Valley Day Trip from Marrakech](https://www.highlightsmoroccotours.com/blog/ourika-valley-morocco/): ourika Valley from Marrakech: how far it is, the Setti Fatma waterfalls, the best time, what to wear and how to book a private day trip. Price on request.
+- [Agafay Desert from Marrakech](https://www.highlightsmoroccotours.com/blog/agafay-desert-morocco/): agafay Desert from Marrakech: how far it is, quad, camel ride and sunset dinner, the best time and how to book a private trip. Price on request.
+- [Marrakech Holidays](https://www.highlightsmoroccotours.com/blog/marrakech-holidays/): marrakech holidays: how many days, best time, where to stay and day trips, plus private tours from 249 euros. We do not sell flights. Get a free quote.
+- [Morocco All Inclusive](https://www.highlightsmoroccotours.com/blog/morocco-all-inclusive/): morocco all inclusive: where the resorts are, best time, and how they compare with private tours from 249 euros. We do not sell resort packages. Free quote.
+- [Toubkal Trek](https://www.highlightsmoroccotours.com/blog/toubkal-trek/): toubkal trek guide: 2-day route from Imlil, difficulty, best season, guide and gear, plus private transfers and tours from 249 euros. Get a free quote.
+- [Christmas and New Year in Morocco](https://www.highlightsmoroccotours.com/blog/christmas-new-year-in-morocco/): christmas and New Year in Morocco: where to go, weather, New Year's Eve ideas and private trips from 249 euros. Book desert camps and drivers early. Free quote.
+- [Asilah, Morocco](https://www.highlightsmoroccotours.com/blog/asilah-morocco/): asilah, Morocco guide: things to do, whitewashed medina, beaches, best time and how to get there from Tangier, plus private tours from 249 euros. Free quote.
+- [Ifrane, Morocco](https://www.highlightsmoroccotours.com/blog/ifrane-morocco/): ifrane, Morocco guide: things to do, snow, cedar forest, weather and how to get there from Fes, plus private tours from 249 euros. Get a free quote.
+- [Where to Stay in Marrakech](https://www.highlightsmoroccotours.com/blog/where-to-stay-in-marrakech/): where to stay in Marrakech: the best areas, riad or hotel, tips for choosing and booking, plus private tours from 249 euros. Get a free quote.
+- [Morocco in Summer](https://www.highlightsmoroccotours.com/blog/morocco-in-summer/): morocco in summer: June, July and August weather, where to go, how to beat the heat and what to avoid, plus private tours from 249 euros. Free quote.
+- [Agadir, Morocco](https://www.highlightsmoroccotours.com/blog/agadir-morocco/): agadir, Morocco travel guide: things to do, beaches, weather and how to get there from Marrakech, plus private tours from 249 euros. Get a free quote.
+- [Skiing in Morocco](https://www.highlightsmoroccotours.com/blog/skiing-in-morocco/): skiing in Morocco: Oukaimeden, ski season, lifts, gear and the trip from Marrakech, plus private winter tours from 249 euros. Get a free quote.
+- [Morocco in Ramadan](https://www.highlightsmoroccotours.com/blog/morocco-in-ramadan/): morocco in Ramadan 2027: dates, opening hours, food, etiquette and weather, plus private tours from 249 euros that run all month. Get a free quote.
+- [Morocco in November](https://www.highlightsmoroccotours.com/blog/morocco-in-november/): morocco in November: weather by city, the Sahara in cooler weather, key dates and what to pack, plus private tours from 249 euros. Get a free quote.
+- [Morocco in October](https://www.highlightsmoroccotours.com/blog/morocco-in-october/): morocco in October: weather by city, warm Sahara nights, key dates and what to pack, plus private tours from 249 euros. Get a free quote on WhatsApp.
+- [Best Places to Visit in Morocco](https://www.highlightsmoroccotours.com/blog/best-places-to-visit-in-morocco/): best places to visit in Morocco: Marrakech, Fes, the Sahara, Chefchaouen and more, with days needed, when to go and private tours from 249 euros.
+- [Morocco in May](https://www.highlightsmoroccotours.com/blog/morocco-in-may/): morocco in May: weather by city, Eid al-Adha 2027, hot Sahara afternoons and what to pack, plus private tours from 249 euros. Get a free quote.
+- [Morocco in September](https://www.highlightsmoroccotours.com/blog/morocco-in-september/): morocco in September: weather by city, the Sahara as the heat eases, key dates and what to pack, plus private tours from 249 euros. Get a free quote.
+- [Morocco in April](https://www.highlightsmoroccotours.com/blog/morocco-in-april/): morocco in April: weather by city, Easter crowds, green valleys, warm Sahara days and what to pack, plus private tours from 249 euros. Free quote.
+- [Morocco in January](https://www.highlightsmoroccotours.com/blog/morocco-in-january/): morocco in January: weather by city, cold desert nights, Atlas snow, key dates and what to pack, plus private tours from 249 euros. Free quote.
+- [Saadian Tombs Marrakech](https://www.highlightsmoroccotours.com/blog/saadian-tombs-marrakech/): saadian Tombs in Marrakech: history, what to see, tickets, hours, best time and how to combine them with the Bahia Palace, plus private tours. Free quote.
+- [Morocco in February](https://www.highlightsmoroccotours.com/blog/morocco-in-february/): morocco in February: weather by city, cold desert nights, Atlas snow and Ramadan 2027, plus private tours from 249 euros. Free quote, Highlights Morocco Tours.
+- [Morocco in March](https://www.highlightsmoroccotours.com/blog/morocco-in-march/): morocco in March: weather by city, warm Sahara days, Easter 28 March 2027 and the end of Ramadan, plus private tours from 249 euros. Free quote.
+- [Restaurants in Marrakech](https://www.highlightsmoroccotours.com/blog/restaurants-in-marrakech/): best restaurants in Marrakech: where to eat in the medina, Guéliz and Jemaa el-Fnaa, what to order, plus a cooking class and private tours. Free quote.
+- [Morocco Tour Packages 2027: Private Desert Tours, Fixed Price](https://www.highlightsmoroccotours.com/blog/morocco-tour-packages-2027/): morocco tour packages 2027: private desert tours from Marrakech, a private tour of Morocco from 249 euros, what is included, how the fixed price is set in a written quote and where to book. Free quote.
+- [4x4 Rental in Morocco Without a Driver](https://www.highlightsmoroccotours.com/blog/4x4-rental-morocco-without-driver/): 4x4 rental in Morocco without a driver: licence, insurance, roads and the desert, plus private tours with a driver from 249 euros. Free quote.
+- [Morocco Tours from Portugal](https://www.highlightsmoroccotours.com/blog/morocco-tours-from-portugal/): morocco tours from Portugal with Highlights Morocco Tours: private trips from 249 euros, no visa for EU passports, flights from Lisbon and Porto, free quote.
+- [Fes Tours](https://www.highlightsmoroccotours.com/blog/fes-tours/): fes tours with Highlights Morocco Tours: private medina tours, Volubilis and Meknes day trips, and 3 to 14-day tours from Fes from 249 euros. Free quote.
+- [Tangier Tours](https://www.highlightsmoroccotours.com/blog/tangier-tours/): tangier tours with Highlights Morocco Tours: private city and coast days, Chefchaouen, and 5 to 14-day tours from Tangier from 489 euros. Free quote, book direct.
+- [Morocco Tours from the USA](https://www.highlightsmoroccotours.com/blog/morocco-tours-from-usa/): morocco tours from the USA with Highlights Morocco Tours: private trips from 249 euros, no visa for US passports, flights, payment and how to book direct.
+- [Morocco Tours from Spain](https://www.highlightsmoroccotours.com/blog/morocco-tours-from-spain/): morocco tours from Spain: take the ferry from Tarifa to Tangier and join a private tour with driver and guide. Day trip or 5 to 14 days, from 489 euros. Free quote.
+- [Imperial Cities of Morocco Tour](https://www.highlightsmoroccotours.com/blog/imperial-cities-of-morocco-tour/): imperial cities of Morocco tour: Rabat, Meknes, Fes and Marrakech in 8 to 10 days with a private driver and local guide. Route, prices from 649 euros and how to book.
+- [Casablanca Tours](https://www.highlightsmoroccotours.com/blog/casablanca-tours/): casablanca tours with a private driver and local guide: city visit with the Hassan II Mosque, Rabat and 8, 10 and 14-day routes from 649 euros. Free quote.
+- [Fes to Marrakech Desert Tour](https://www.highlightsmoroccotours.com/blog/fes-to-marrakech-desert-tour/): fes to Marrakech desert tour in 3 days: Middle Atlas, a night in the Sahara at Merzouga, Dades Valley and Ait Ben Haddou. Private driver and guide, from 249 euros.
+- [Morocco Family Tour](https://www.highlightsmoroccotours.com/blog/morocco-family-tour/): morocco family tour with a private driver and local guide: best itineraries for kids, the desert night, ages, safety, what is included and how to book. Free quote.
+- [Morocco Highlights Tour](https://www.highlightsmoroccotours.com/blog/morocco-highlights-tour/): morocco highlights tour: the 8 places you should not miss, 3, 7, 10 and 14-day routes, private or small group, what is included, prices from 249 euros and how to book.
+- [Zagora Desert Tour from Marrakech](https://www.highlightsmoroccotours.com/blog/zagora-desert-tour-from-marrakech/): zagora desert tour from Marrakech: 2 and 3-day private tours through Ait Ben Haddou and the Draa Valley, a night in a desert camp, prices from 249 euros and how to book.
+- [Religion in Morocco](https://www.highlightsmoroccotours.com/blog/religion-in-morocco/): religion in Morocco explained: Islam as the state religion, the Jewish heritage, which mosques visitors can enter, Ramadan and holidays, and respectful tips for travellers.
+- [Luxury Desert Camp in Morocco](https://www.highlightsmoroccotours.com/blog/luxury-desert-camp-morocco/): luxury desert camps in Morocco: Merzouga vs Erg Chigaga, what a luxury tent includes, what to ask before booking, best time and how to book a private tour with a free quote.
+- [All-Inclusive Morocco Trip](https://www.highlightsmoroccotours.com/blog/viaje-a-marruecos-todo-incluido/): all-inclusive trip to Morocco: what a private package includes and what it does not, prices from 249 euros, 3 to 10-day itineraries and how to book with a free quote.
+- [Organised Trip to Morocco](https://www.highlightsmoroccotours.com/blog/viaggio-organizzato-in-marocco/): organised trip to Morocco: private, group or on your own, 3 to 10-day itineraries with the desert, prices from 249 euros and how to book with a free quote.
+- [Private Driver in Morocco](https://www.highlightsmoroccotours.com/blog/morocco-private-driver/): hire a private driver in Morocco: what is included, drive times between cities, driver or driver-guide, tips, and how to book a private tour with a free quote.
+- [Excursions from Marrakech](https://www.highlightsmoroccotours.com/blog/excursiones-desde-marrakech/): the best excursions from Marrakech: Essaouira, Ourika, Ouzoud, Agafay, the Atlas, Ait Ben Haddou and the Merzouga desert, with durations, tips and how to book privately.
+- [Morocco Culture](https://www.highlightsmoroccotours.com/blog/morocco-culture/): moroccan culture explained: religion, languages, hospitality, food, crafts and music, etiquette tips for visitors, main festivals and how to live them on a private tour.
+- [Morocco High-Speed Train](https://www.highlightsmoroccotours.com/blog/morocco-high-speed-train/): morocco's high-speed train Al Boraq: route Tangier to Casablanca, travel time, tickets, stations, tips, and how to combine the train with a private tour.
+- [Best Beaches in Morocco](https://www.highlightsmoroccotours.com/blog/best-beaches-in-morocco/): the best beaches in Morocco: Essaouira, Agadir, Taghazout, Legzira, Oualidia and more, what each is good for, when to swim and how to add the coast to a private tour.
+- [Facts About Morocco](https://www.highlightsmoroccotours.com/blog/facts-about-morocco/): facts about Morocco: the key facts at a glance, 15 fun and surprising facts, what Morocco is known for and how to see it on a private tour.
+- [Morocco in 7 Days](https://www.highlightsmoroccotours.com/blog/marruecos-en-7-dias/): morocco in 7 days: 3 realistic routes (desert, imperial cities, Marrakech and coast), the classic route day by day, and how to book a private tour.
+- [The Souks of Marrakech](https://www.highlightsmoroccotours.com/blog/marrakech-souks/): marrakech souks explained: the 8 main souks, a simple 3-hour route from Jemaa el-Fnaa, how to haggle, what to buy and how to avoid false guides.
+- [Morocco in December](https://www.highlightsmoroccotours.com/blog/morocco-in-december/): morocco in December: weather by city, how cold the Sahara nights are, where to go for sun, snow in the Atlas, what to pack and how to book a private winter tour.
+- [Capital of Morocco](https://www.highlightsmoroccotours.com/blog/capital-de-marruecos/): what is the capital of Morocco? Rabat. What Casablanca is, the 4 imperial cities (Rabat, Fes, Meknes and Marrakech), what to see in each and how to visit them on a private tour.
+- [Cities in Morocco](https://www.highlightsmoroccotours.com/blog/ciudades-de-marruecos/): cities in Morocco with a map: Marrakech, Fes, Rabat, Casablanca, Chefchaouen, Essaouira and more, what to see in each, how many days and how to plan your route on a private tour.
+- [What to See in Morocco](https://www.highlightsmoroccotours.com/blog/que-ver-en-marruecos/): what to see in Morocco: the 12 must-see places (Marrakech, Fes, the Sahara, Chefchaouen, Ait Ben Haddou and more), 3, 7 and 10-day routes and how to book a private tour.
+- [Weekend Trips to Morocco](https://www.highlightsmoroccotours.com/blog/escapadas-a-marruecos/): weekend trips and short breaks to Morocco: 2 to 5-day ideas, a weekend in Marrakech, the desert in 3 or 4 days, how to get there, prices from 249 EUR and how to book.
+- [Alternative Trip to Morocco](https://www.highlightsmoroccotours.com/blog/viaje-alternativo-a-marruecos/): alternative trip to Morocco: off the beaten path routes through the Draa Valley, the Atlas, the north and the coast, with an Amazigh guide and a private tour. Free quote.
+- [Todra Gorge](https://www.highlightsmoroccotours.com/blog/todra-gorge-morocco/): todra Gorge in Morocco: where it is, how to visit from Marrakech and Merzouga, the walk through the canyon, climbing, the best time and tours that include it.
+- [Marrakech to Fes](https://www.highlightsmoroccotours.com/blog/marrakech-to-fes/): marrakech to Fes: distance, travel time, train, bus, flight and private driver compared, plus the desert route via Merzouga and how to book a private trip.
+- [Dades Valley](https://www.highlightsmoroccotours.com/blog/dades-valley-morocco/): dades Valley in Morocco: the Valley of a Thousand Kasbahs, the Dades Gorges and their switchbacks, the Monkey Fingers walk, how to visit and the best time.
+- [Marrakech to Essaouira](https://www.highlightsmoroccotours.com/blog/marrakech-to-essaouira/): marrakech to Essaouira: distance, travel time, bus, shared taxi and private driver compared, whether a day trip works and how to book a private trip.
+- [Imlil, High Atlas](https://www.highlightsmoroccotours.com/blog/imlil-morocco/): imlil in the High Atlas: how to visit from Marrakech in a day, the easy walks, the Toubkal base, where to eat and stay, the best time and how to book.
+- [Erg Chebbi Dunes](https://www.highlightsmoroccotours.com/blog/erg-chebbi-dunes/): erg Chebbi dunes in Morocco: where they are, how to visit from Marrakech, camel rides, desert camps, quad and buggy, sunrise and sunset, and the best time to go.
+- [Fes to Chefchaouen](https://www.highlightsmoroccotours.com/blog/fes-to-chefchaouen/): fes to Chefchaouen: distance, travel time, bus, shared taxi and private driver compared, whether a day trip works, the best stops and how to book.
+- [Casablanca to Fes](https://www.highlightsmoroccotours.com/blog/casablanca-to-fes/): casablanca to Fes: distance, travel time, train, bus, shared taxi and private transfer compared, how to go from the airport and how to book a private trip.
+- [Rabat to Marrakech](https://www.highlightsmoroccotours.com/blog/rabat-to-marrakech/): rabat to Marrakech: distance, travel time, train, bus, shared taxi and private transfer compared, the stop in Casablanca and how to book a private trip.
+- [Volubilis Day Trip from Fes](https://www.highlightsmoroccotours.com/blog/volubilis-day-trip-from-fes/): volubilis day trip from Fes: the Roman ruins and mosaics, Moulay Idriss and Meknes, how long it takes, how to go, the best time and how to book a private trip.
+- [Marrakech to Agadir](https://www.highlightsmoroccotours.com/blog/marrakech-to-agadir/): marrakech to Agadir: distance, travel time, bus, shared taxi and private driver compared, the stops on the way and how to book a private transfer.
+- [Meknes, the imperial city](https://www.highlightsmoroccotours.com/blog/meknes-morocco/): meknes in Morocco: the imperial city, Bab Mansour, the Moulay Ismail mausoleum and the medina, how to visit it as a day trip from Fes, and how to book.
+- [Marrakech to Chefchaouen](https://www.highlightsmoroccotours.com/blog/marrakech-to-chefchaouen/): marrakech to Chefchaouen: distance, travel time, train, bus, flight and private driver compared, the best route with stops and how to book a private trip.
+- [3-Day Desert Tour from Marrakech](https://www.highlightsmoroccotours.com/blog/3-day-desert-tour-from-marrakech/): 3-day desert tour from Marrakech to Merzouga: day-by-day itinerary, private tour from 249 EUR, what is included, best time and how to book. Free quote.
+- [Morocco Private Tours](https://www.highlightsmoroccotours.com/blog/morocco-private-tours/): morocco private tours with your own driver and local guide: routes from 2 to 14 days, prices from 249 EUR, what is included and how to book. Free quote.
+- [Morocco Holidays & Tour Packages](https://www.highlightsmoroccotours.com/blog/morocco-holidays-tour-packages/): morocco holidays and tour packages from 249 EUR: private 3 to 14 day routes, what is included, prices, best time and how to choose and book. Free quote.
+- [Luxury Trip to Morocco](https://www.highlightsmoroccotours.com/blog/luxury-trip-to-morocco-7-day-itinerary/): plan a luxury trip to Morocco: a 7-day itinerary with riads, a luxury desert camp in Merzouga, private driver and guide, best time, stays and how to book.
+- [Best day trips from Marrakech](https://www.highlightsmoroccotours.com/blog/best-day-trips-from-marrakech/): best day trips from Marrakech: Ourika Valley, Ouzoud Waterfalls, Ait Ben Haddou, Essaouira, the Agafay desert and the Atlas, with times, a comparison and how to book.
+- [Things to do in Merzouga](https://www.highlightsmoroccotours.com/blog/things-to-do-in-merzouga/): things to do in Merzouga and Erg Chebbi: camel trekking, an overnight desert camp, quad and buggy from 50 EUR, a 4x4 with nomads, sunrise dunes and how to book.
+- [Small Group Tours in Morocco](https://www.highlightsmoroccotours.com/blog/small-group-tours-morocco/): small group tours in Morocco explained: shared vs private tours, who each suits, popular routes from Marrakech, what to check before booking and how to get a quote.
+- [2-Day Tour from Marrakech to Merzouga or Zagora](https://www.highlightsmoroccotours.com/blog/2-day-desert-tour-from-marrakech/): 2-day tour from Marrakech to Merzouga (560 km) or Zagora (350 km): driving times, hour-by-hour first day, whether you arrive for sunset, what is included and how to book.
+- [Moroccan Cooking Class in Marrakech](https://www.highlightsmoroccotours.com/blog/moroccan-cooking-class-marrakech-guide/): moroccan cooking class in Marrakech: what you cook, how it works step by step, tagine and spices, what to bring, for families and couples, and how to book.
+- [Tangier to Marrakech Tour](https://www.highlightsmoroccotours.com/blog/tangier-to-marrakech-tour/): tangier to Marrakech private tour: 5-day and 8-day routes via Tetouan, Chefchaouen, Fes, the Sahara and Ait Ben Haddou, with itineraries, ferry arrivals and how to book.
+- [What is a Riad?](https://www.highlightsmoroccotours.com/blog/what-is-a-riad-marrakech/): what is a riad in Marrakech? Meaning, layout, riad vs hotel, the best areas, what to expect, pools and heating, how to choose and book a riad stay with a local team.
+- [Camel riding in Morocco](https://www.highlightsmoroccotours.com/blog/camel-riding-in-morocco/): Camel riding in Morocco explained: best places (Merzouga, Zagora, Agafay), sunset or sunrise treks, one night in a desert camp, what to wear, safety and how to book.
+- [Merzouga desert camp](https://www.highlightsmoroccotours.com/blog/merzouga-desert-camp-guide/): Merzouga desert camp guide: standard vs luxury camps, private tents, bathrooms, meals, the camel ride in, sunrise, best season and how to book your night in the Sahara.
+- [Casablanca to Marrakech](https://www.highlightsmoroccotours.com/blog/casablanca-to-marrakech/): Casablanca to Marrakech: distance, travel time, train, bus, taxi and private transfer compared, from the airport, tips, and how to turn the trip into a private tour.
+- [Marrakech to Merzouga](https://www.highlightsmoroccotours.com/blog/marrakech-to-merzouga/): Marrakech to Merzouga explained: distance, driving time, bus, private driver and 2, 3 or 4-day tours, the route through the Atlas, stops and how to book.
+- [Fes to Merzouga](https://www.highlightsmoroccotours.com/blog/fes-to-merzouga/): Fes to Merzouga explained: distance, driving time, bus, private driver and the 3-day desert tour via the Middle Atlas, Midelt and the Ziz Valley, with stops and how to book.
+- [Desert tours from Marrakech](https://www.highlightsmoroccotours.com/blog/desert-tours-from-marrakech/): Desert tours from Marrakech compared: 2, 3 and 4-day Sahara tours to Merzouga or Zagora, what each includes, who they suit, the best season and how to book.
+- [Marrakech to Casablanca](https://www.highlightsmoroccotours.com/blog/marrakech-to-casablanca/): Marrakech to Casablanca: distance, travel time, train, bus, taxi and private transfer compared, how to reach Casablanca airport and how to book a private trip.
+- [Marrakech tours: book direct](https://www.highlightsmoroccotours.com/blog/marrakech-tours/): Book private Marrakech tours direct: day trips, Sahara desert tours from 249 EUR and multi-day routes, with a local guide, a free quote and WhatsApp support.
+- [Sahara desert tours in Morocco](https://www.highlightsmoroccotours.com/blog/sahara-desert-tours/): Book private Sahara desert tours in Morocco: Merzouga and Zagora from Marrakech, Fes or Casablanca, from 249 EUR, with a local guide and a free quote.
+- [Morocco tours: book direct](https://www.highlightsmoroccotours.com/blog/morocco-tours/): Morocco tours compared: private tours from 2 to 14 days, desert, imperial cities and honeymoon routes, from 249 EUR, with a free quote and direct booking.
+- [Morocco travel agency: choose a local one](https://www.highlightsmoroccotours.com/blog/morocco-travel-agency/): Choosing a Morocco travel agency: local agency vs online marketplace, what to check, red flags, tours from 249 EUR and how to book direct from Marrakech.
+- [Morocco vacation packages: book direct](https://www.highlightsmoroccotours.com/blog/morocco-vacation-packages/): Morocco vacation packages explained: 3 to 14-day private trips, what is included, flights, costs from 249 EUR and how to book direct with a local team.
+- [Morocco tour guide: hire a local one](https://www.highlightsmoroccotours.com/blog/morocco-tour-guide/): Hire a private Morocco tour guide: local guides for Marrakech, Fes and the Sahara, what to check, tours from 249 EUR and how to book direct.
+- [Cheap trip to Morocco: travel on a budget](https://www.highlightsmoroccotours.com/blog/viaje-a-marruecos-barato/): Cheap trip to Morocco: how to travel on a budget with private tours from 249 EUR, what to save on, what never to cut and how to book direct from Marrakech.
+- [Languages spoken in Morocco](https://www.highlightsmoroccotours.com/blog/languages-spoken-in-morocco/): what languages are spoken in Morocco? Arabic, Darija, Amazigh, French, Spanish and English, which one travellers need, and useful Darija phrases for your trip.
+- [Morocco Package Tours](https://www.highlightsmoroccotours.com/blog/morocco-package-tours-guide/): morocco package tours explained: what a package includes, private vs group, how to compare offers, sample routes from 2 to 14 days, from 249 EUR per person, and how to book.
+- [Marrakech weather by month](https://www.highlightsmoroccotours.com/blog/marrakech-weather/): Marrakech weather by month: temperatures, rain, sunshine, what to pack, the best time to visit and how the weather changes in the Atlas, the desert and the coast
+- [Where is Morocco?](https://www.highlightsmoroccotours.com/blog/where-is-morocco/): where is Morocco: location on the world map, neighbours and borders, regions, main cities and distances, climate and how to get there
+- [What time is it in Morocco now?](https://www.highlightsmoroccotours.com/blog/what-time-is-it-in-morocco-now/): what time is it in Morocco now: live clock, GMT all year since 20 September 2026, no more Ramadan time change, time differences with major cities, sunrise and sunset and opening hours
+- [Solar eclipse 2027 in Morocco](https://www.highlightsmoroccotours.com/blog/solar-eclipse-morocco-2027/): total solar eclipse of 2 August 2027 in Morocco: path of totality over Tangier and northern Morocco, duration, best places to watch, eclipse safety and trip planning
+- [Atlas Mountains Day Trip from Marrakech](https://www.highlightsmoroccotours.com/blog/atlas-mountains-day-trip-from-marrakech/): atlas Mountains day trip from Marrakech: Ourika, Imlil, Ouzoud or Ait Ben Haddou compared by time and cost, a sample day, shared or private, and how to book.
+- [Morocco desert tours: routes and how many days](https://www.highlightsmoroccotours.com/blog/morocco-desert-tours/): Morocco desert tours: best routes from Marrakech, Fes and Ouarzazate, how many days you need, desert camps, camel treks and what to check before you book
+- [Jemaa el-Fnaa, Marrakech](https://www.highlightsmoroccotours.com/blog/jemaa-el-fnaa-marrakech/): Jemaa el-Fnaa in Marrakech: what to see and eat, the best time to go, safety tips and how to enjoy the famous square, day and night
+- [Snow in Morocco: where and when](https://www.highlightsmoroccotours.com/blog/snow-in-morocco/): snow in Morocco: where and when it snows in the High Atlas, Oukaimeden and Ifrane, winter tips and how to plan a trip
+- [Ouarzazate, Morocco: what to do](https://www.highlightsmoroccotours.com/blog/things-to-do-in-ouarzazate/): Ouarzazate, Morocco: things to do, how to get there from Marrakech, weather by season, where to stay and day trips to Ait Ben Haddou and the Draa Valley
+- [A Morocco honeymoon for two](https://www.highlightsmoroccotours.com/blog/morocco-honeymoon/): Morocco honeymoon: romantic ideas, a sample itinerary, best time to go and private honeymoon tour tips for couples
+- [Things to do in Essaouira](https://www.highlightsmoroccotours.com/blog/things-to-do-in-essaouira/): things to do in Essaouira: 12 best experiences, the medina, ramparts, port, beach, kitesurfing and how to visit from Marrakech
+- [How much does a Morocco tour cost?](https://www.highlightsmoroccotours.com/blog/morocco-tour-cost/): how much a Morocco tour costs: what changes the price, what is included, extras to budget for, how to compare quotes and private tours from 249 EUR
+- [Agafay desert vs the Sahara](https://www.highlightsmoroccotours.com/blog/agafay-desert-vs-sahara/): Agafay desert vs Sahara: distance, scenery, activities and days needed, and which desert to choose from Marrakech
+- [Things to do in Fes](https://www.highlightsmoroccotours.com/blog/things-to-do-in-fes/): things to do in Fes: 12 best experiences, a 2-day plan, day trips from Fes and practical tips
+- [Morocco currency and tipping](https://www.highlightsmoroccotours.com/blog/morocco-currency-money-tipping/): Morocco currency and tipping: the dirham, cash, ATMs, cards, exchange, tipping and money scams
+- [Things to do in Marrakech](https://www.highlightsmoroccotours.com/blog/things-to-do-in-marrakech/): things to do in Marrakech: 15 best experiences, a 3-day plan, day trips and practical tips
+- [Marrakech travel guide](https://www.highlightsmoroccotours.com/blog/marrakech-travel-guide/): Marrakech travel guide: where to eat, what to wear, New Year Eve in Marrakech, Al Boraq first vs second class and tours from Marrakech
+- [Moroccan food: 15 dishes to try](https://www.highlightsmoroccotours.com/blog/moroccan-food-guide/): Moroccan food guide: 15 dishes to try, street food, drinks, etiquette, vegetarian tips and cooking classes
+- [Best time to visit Morocco](https://www.highlightsmoroccotours.com/blog/best-time-to-visit-morocco/): best time to visit Morocco: season by season, month by month, by region, Ramadan and how to choose your dates
+- [Is Morocco safe for tourists?](https://www.highlightsmoroccotours.com/blog/is-morocco-safe-for-tourists/): is Morocco safe for tourists: real risks, scams, solo women, health, emergency numbers and how a private tour helps
+- [Best Morocco tour companies](https://www.highlightsmoroccotours.com/blog/best-morocco-tour-companies/): best Morocco tour companies: 4 types of operator, shortlist method, quote comparison, prices and questions to ask
+- [How to choose the best Morocco tour company](https://www.highlightsmoroccotours.com/blog/how-to-choose-the-best-morocco-tour-company/): how to choose the best Morocco tour company: 12-point checklist, red flags, private vs group tours, prices and questions to ask
+- [5-Day Marrakech Itinerary: Medina, Atlas, Agafay and Essaouira](https://www.highlightsmoroccotours.com/blog/5-day-marrakech-itinerary/): 5 days in Marrakech with day trips and activities
+- [10-Day Morocco Itinerary: Imperial Cities, Sahara and Coast](https://www.highlightsmoroccotours.com/blog/10-day-morocco-itinerary/): 10-day itinerary: imperial cities and Sahara
+- [Merzouga or Zagora: How to Choose Your Desert Route](https://www.highlightsmoroccotours.com/blog/merzouga-or-zagora/)
+- [Ait Ben Haddou: A Must-See Stop on the Road to the Sahara](https://www.highlightsmoroccotours.com/blog/ait-ben-haddou/)
+- [What to Check Before Booking a Sahara Desert Tour](https://www.highlightsmoroccotours.com/blog/what-to-check-before-booking-a-sahara-tour/)
+- [Ourika, Ouzoud or Ait Ben Haddou: Which Day Trip from Marrakech?](https://www.highlightsmoroccotours.com/blog/ourika-ouzoud-or-ait-ben-haddou-day-trips/)
+- [Your Morocco trip, with a personal offer](https://www.highlightsmoroccotours.com/offer/)
+- [Plan your private Morocco trip](https://www.highlightsmoroccotours.com/contact/)
 
 ## How to book
 
 Request a free quote through the website contact form, by email or on WhatsApp. Itineraries and prices are confirmed in the quote.
 
 ## Legal
-- https://www.highlightsmoroccotours.com/contact-information/ (contact details of Highlights Morocco Tours: email and WhatsApp)
-- https://www.highlightsmoroccotours.com/booking-terms/ (booking terms: how booking works, prices, payment, what is included, changes)
-- https://www.highlightsmoroccotours.com/refund-policy/ (refund policy: cancellations, refunds and events outside our control)
-- https://www.highlightsmoroccotours.com/terms-of-service/ (terms of use of the website)
-- https://www.highlightsmoroccotours.com/privacy-policy/ (privacy and cookie policy: what data we collect, cookies used, providers, retention and your rights)
+- [Contact information](https://www.highlightsmoroccotours.com/contact-information/): contact details of Highlights Morocco Tours: email and WhatsApp
+- [Booking terms](https://www.highlightsmoroccotours.com/booking-terms/): booking terms: how booking works, prices, payment, what is included, changes
+- [Refund policy](https://www.highlightsmoroccotours.com/refund-policy/): refund policy: cancellations, refunds and events outside our control
+- [Terms of service](https://www.highlightsmoroccotours.com/terms-of-service/): terms of use of the website
+- [Privacy and cookie policy](https://www.highlightsmoroccotours.com/privacy-policy/): privacy and cookie policy: what data we collect, cookies used, providers, retention and your rights

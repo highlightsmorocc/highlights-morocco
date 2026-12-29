@@ -178,7 +178,7 @@ def panel(m, lang, page, mobile):
     out.append("</div>")
     f = m.get("feature")
     if f and not mobile:
-        out.append(f'<a class="hm-feature" href="{url(f["path"])}"><span class="hm-photo"><img src="/public/{f["img"]}.webp" alt="" width="600" height="400" loading="lazy" decoding="async" /></span>'
+        out.append(f'<a class="hm-feature" href="{url(f["path"])}"><span class="hm-photo"><img src="/public/{f["img"]}.webp" alt="" role="presentation" width="600" height="400" loading="lazy" decoding="async" /></span>'
                    f'<span class="hm-eyebrow">{esc(f["eyebrow"][lang])}</span><strong>{esc(f["title"][lang])}</strong><span class="hm-text">{esc(f["text"][lang])}</span></a>')
     body = "".join(out)
     if mobile:
